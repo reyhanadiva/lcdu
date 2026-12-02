@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>LCDU — Tanya Jawab Pendaftaran</title>
+<!-- Sumber PDF "Unduh tanya jawab lengkap" di FAQ (assets/dokumen/LCDU-Tanya-Jawab.pdf).
+     Isi = dokumen resmi "Q And A LCDU OPEN REGISTRATION" (Des 2026), dirapikan supaya sama dengan citra beasiswa di web
+     (tanpa "Non Profit"/"gratis"; "Biaya Registrasi 100K" → kontribusi term pertama Rp100.000). Fakta TIDAK ditambah,
+     kecuali yang sudah ada di web (syarat, nilai program & beasiswa). Buat ulang: python3 tools/buat-faq-pdf.py -->
+<style>
+@font-face{font-family:Fraunces;src:url(../../fonts/fraunces-latin.woff2) format("woff2");font-weight:300 700}
+@font-face{font-family:"Plus Jakarta Sans";src:url(../../fonts/plus-jakarta-sans-latin.woff2) format("woff2");font-weight:200 800}
+@font-face{font-family:"Noto Naskh Arabic";src:url(../../fonts/noto-naskh-arabic-arabic.woff2) format("woff2");font-weight:400 700}
+@page{size:A4;margin:18mm 18mm 20mm}
+:root{--ink:#10163A;--soft:#4B4F63;--biru:#1724C0;--hijau:#1E6B3A;--logo-hijau:#7FA33F;--merah:#B3202E;--kunyit:#FFC21A;--kertas:#FCF9F4}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font:400 10.5pt/1.55 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink)}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+header img{height:56px;width:auto;display:block}
+header .ket{text-align:right;font-size:9pt;color:var(--soft);line-height:1.4}
+h1{font-family:Fraunces,serif;font-weight:700;font-size:26pt;line-height:1.05;letter-spacing:-.02em;margin:18px 0 6px}
+h1 em{font-style:normal;color:var(--hijau)}
+.lede{margin:0 0 6px;color:var(--soft);max-width:62ch}
+.pita{height:5px;margin:14px 0 4px;background:repeating-linear-gradient(90deg,var(--merah) 0 18px,transparent 18px 22px,var(--logo-hijau) 22px 40px,transparent 40px 44px,var(--ink) 44px 62px,transparent 62px 66px)}
+ol.qa{list-style:none;margin:0;padding:0;counter-reset:q}
+ol.qa>li{counter-increment:q;break-inside:avoid;display:grid;grid-template-columns:34px 1fr;column-gap:10px;padding:12px 0;border-bottom:1px dotted #B9B6C4}
+ol.qa>li::before{content:counter(q,decimal-leading-zero);font-family:Fraunces,serif;font-weight:700;font-size:12pt;color:var(--merah);padding-top:1px}
+h2{grid-column:2;margin:0 0 4px;font-family:Fraunces,serif;font-weight:700;font-size:13pt;line-height:1.25}
+.j{grid-column:2}
+.j p{margin:0 0 4px}
+.j ul{margin:2px 0 0;padding-left:16px}
+.j li{margin:1px 0}
+.j li::marker{color:var(--hijau)}
+b{font-weight:700}
+.angka{font-variant-numeric:tabular-nums}
+s{color:var(--soft)}
+.kontak{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 16px;background:var(--ink);color:#fff;border-radius:3px}
+.kontak b{font-family:Fraunces,serif;font-size:13pt}
+.kontak span{font-size:9.5pt;opacity:.9}
+.kontak .no{font-family:Fraunces,serif;font-weight:700;font-size:15pt;color:var(--kunyit);letter-spacing:.02em}
+footer{margin-top:10px;font-size:8.5pt;color:var(--soft)}
+[lang=ar]{font-family:"Noto Naskh Arabic",serif}
+</style>
+</head>
+<body>
+<header>
+  <img src="../../assets/brand/web/lcdu-lockup-color-240h.png" alt="LCDU, For a Better Ummah">
+  <div class="ket">Language Course for Da'wah dan Ummah<br>Kelas online Bahasa Inggris &amp; Bahasa Arab<br>Dikelola Yayasan Taqwa Cerdas Kreatif</div>
+</header>
+<h1>Tanya jawab <em>pendaftaran</em></h1>
+<p class="lede">Hal-hal yang paling sering ditanyakan calon pelajar LCDU, dari program, jadwal, sampai Placement Test.</p>
+<div class="pita" aria-hidden="true"></div>
+
+<ol class="qa">
+  <li><h2>Apa itu LCDU?</h2><div class="j"><p>LCDU (Language Course for Da'wah dan Ummah) adalah lembaga kursus Bahasa Inggris dan Bahasa Arab yang memadukan nilai-nilai Islam dalam kurikulumnya, dengan metode belajar yang menyenangkan dan efektif. LCDU dikelola Yayasan Taqwa Cerdas Kreatif.</p></div></li>
+
+  <li><h2>Apa keunggulan LCDU?</h2><div class="j"><ul>
+    <li>Atmosfer pendidikan yang Islami.</li>
+    <li>Pendekatan komunikatif yang berpusat pada siswa (communicative language teaching &amp; student-centered learning).</li>
+    <li>Laporan hasil belajar secara berkala.</li>
+    <li>Pengajar berpengalaman dan kompeten, tersertifikasi TKT, CELTA, dan DELTA.</li>
+  </ul></div></li>
+
+  <li><h2>Bahan ajar apa yang dipakai?</h2><div class="j"><ul>
+    <li>Bahasa Inggris: <b>Speakout Third Edition</b> (Pearson).</li>
+    <li>Bahasa Arab: <b>Al-'Arabiyyah Bayna Yadayk</b>.</li>
+  </ul></div></li>
+
+  <li><h2>Apa saja pilihan jadwal belajarnya?</h2><div class="j"><ul class="angka">
+    <li>Kelas weekday Bahasa Inggris: <b>Senin dan Rabu, 16.00–17.30 WIB</b>.</li>
+    <li>Kelas weekday Bahasa Arab: <b>Selasa dan Kamis, 16.00–17.30 WIB</b>.</li>
+    <li>Kelas weekend Bahasa Inggris: <b>Sabtu, 12.30–15.15 WIB</b>.</li>
+  </ul></div></li>
+
+  <li><h2>Apa syarat penerima beasiswa?</h2><div class="j"><ul>
+    <li>Usia minimal 15 tahun.</li>
+    <li>Bisa membaca Al-Qur'an.</li>
+    <li>Punya laptop atau HP.</li>
+    <li>Mengikuti Placement Test.</li>
+    <li>Siap konsisten sampai term selesai.</li>
+  </ul></div></li>
+
+  <li><h2>Berapa biayanya?</h2><div class="j"><p class="angka">Nilai program LCDU <s>Rp1.800.000</s> per term (3 bulan). Beasiswa Yayasan Taqwa Cerdas Kreatif menanggung Rp1.700.000, sehingga kamu membayar kontribusi <b>Rp100.000 per term</b>. Kontribusi term pertama dibayarkan saat registrasi, setelah hasil Placement Test keluar.</p></div></li>
+
+  <li><h2>Apa itu Placement Test?</h2><div class="j"><p>Placement Test LCDU memetakan kemampuan bahasamu, sehingga kamu masuk ke level yang sesuai bersama teman-teman sekelas yang kemampuannya setara.</p></div></li>
+
+  <li><h2>Kapan Placement Test diadakan?</h2><div class="j"><p>Jadwal Placement Test diumumkan oleh Admin LCDU di grup WhatsApp registrasi.</p></div></li>
+
+  <li><h2>Apakah ada jadwal susulan Placement Test?</h2><div class="j"><p>Ada. Admin LCDU akan mengumumkannya kemudian.</p></div></li>
+
+  <li><h2>Apakah ada biaya lain?</h2><div class="j"><p>Tidak ada iuran wajib selain kontribusi per term. Kami menerima donasi (tidak diwajibkan) sesuai dengan kesediaan dan kesanggupan.</p></div></li>
+
+  <li><h2>Bolehkah mengikuti dua program?</h2><div class="j"><p>Boleh, selama jadwalnya tidak bentrok dan kamu bisa berkomitmen mengikuti keduanya. Untuk mengikuti dua program, kamu perlu mengikuti dua Placement Test: Bahasa Inggris dan Bahasa Arab.</p></div></li>
+
+  <li><h2>Berapa lama belajar di LCDU?</h2><div class="j"><p>LCDU adalah kelas reguler, jadi kamu bisa terus belajar sampai mahir. Setiap 3 bulan (satu term) ada kenaikan sublevel, laporan hasil belajar, dan pembukaan registrasi baru.</p></div></li>
+
+  <li><h2>Apakah ada sertifikat?</h2><div class="j"><p>Ada, untuk sublevel terakhir, dengan nilai minimal 70.</p></div></li>
+</ol>
+
+<div class="kontak">
+  <div><b>Info lebih lanjut</b><br><span>Admin LCDU (Mr. Syahril), WhatsApp</span></div>
+  <div class="no">0819-6009-333</div>
+</div>
+<footer>LCDU, Yayasan Taqwa Cerdas Kreatif · Jl. Diponegoro No. 48, Bandung</footer>
+</body>
+</html>

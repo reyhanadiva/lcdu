@@ -132,8 +132,10 @@ Model Kubah & Qibli (TRELLIS.2 dari gambar ChatGPT), sprite, tekstur, `hero/dior
 - Turunan untuk web di `assets/brand/web/` dibuat dengan **memotong dan memperkecil** PNG resmi, bentuk, proporsi, dan
   huruf tidak diubah. Tidak ada tracing ke SVG.
   - `lcdu-logo-color.png` / `lcdu-logo-white.png`: logo lengkap + tagline "For a Better Ummah" (cadangan, tidak dipakai halaman).
-  - `lcdu-lockup-color.png` / `lcdu-lockup-white.png` (720×240) dan turunan `-360.png` (360×120, dipakai halaman):
-    ikon "d" + LCDU + garis, tanpa tagline (navbar, hero, footer).
+  - `lcdu-lockup-{color,white}-{80,120,240}h.png`: logo UTUH (ikon "d" + LCDU + garis + "FOR A BETTER UMMAH"), dari
+    `lcdu-logo-wide.png` dengan padding 2% (footer, PDF FAQ). Lockup lama `-240/-360/720` dihapus 2 Des 2026 karena
+    terpotong (ekor "d" dan tagline hilang — laporan tim LCDU).
+  - `lcdu-mark-{color,white}-{64,96,128}h.png`: ikon "d" saja (navbar, permintaan pemilik 2 Des 2026).
   - Versi putih = semua piksel logo diwarnai putih, kanal transparansi asli dipertahankan.
   - Favicon (`/favicon.ico`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png`) dari ikon "d".
 - Warna logo (diukur dari PNG): biru `#1724C0`, hijau `#7FA33F`, teks tagline `#332C2B`.
@@ -162,17 +164,17 @@ Diurutkan menurut prioritas. Data di bawah **sengaja tidak ditampilkan** sampai 
 **1. Izin & risiko (sebelum rilis publik)**
 - [ ] **Izin penghimpunan donasi (PUB) dan nama pemilik rekening** — konfirmasi Yayasan. Bila belum, set
   `donasi.siapTayang: false`. Situs lama menulis "Yayasan Cerdas Taqwa Kreatif"; nama resmi "Yayasan Taqwa Cerdas
-  Kreatif" — samakan dengan buku rekening. Situs lama juga mencampur "Donasi LCDU" & "Donasi untuk Palestina" di satu
-  rekening: pastikan rekening ini memang untuk donasi Palestina (AWG).
+  Kreatif" — samakan dengan buku rekening (`rekening.atasNama` & `rekeningLcdu.atasNama`). Sejak 2 Des 2026 ada DUA
+  rekening: Palestina/AWG 10.10.11.83.94 dan Pengembangan LCDU 11.10.00.71.71 (dari slide revisi tim LCDU).
 - [ ] **Alamat kantor**: konfirmasi "Jl. Diponegoro No. 48, Citarum, Bandung Wetan, Kota Bandung 40115" (site-config.js `kantor`).
 - [ ] **Izin tertulis** setiap penulis testimoni untuk **foto dan kutipan**, dan anggota tim untuk fotonya.
-- [ ] **Persetujuan orang tua/wali** untuk siswa **di bawah 18 tahun** (sebagian 16–17 tahun) — prosedur dari Yayasan.
+- [ ] **Persetujuan orang tua/wali** untuk siswa **di bawah 18 tahun** (usia minimal kini 15) — prosedur dari Yayasan.
 - [ ] **Logo & foto resmi AWG beserta izin tertulis** → `donasi.logo`. Sekarang: foto stok ilustrasi, tanpa logo.
 - [ ] **Ketentuan penggunaan gambar ChatGPT** untuk keperluan lembaga (gambar hero; aset 3D di arsip).
 
 **2. Verifikasi fakta yang sudah tampil**
-- [ ] **Jadwal kelas**: Inggris Senin & Rabu, Arab Selasa & Kamis, 16.00–17.30 WIB; weekend Sabtu 13.00–16.00 WIB (keduanya).
-- [ ] **Arti "term"**: halaman menulis "per term (semester)", Rp100.000.
+- [x] **Jadwal kelas** (dari Q&A resmi, 2 Des 2026): Inggris Senin & Rabu 16.00–17.30, weekend Inggris Sabtu 12.30–15.15; Arab Selasa & Kamis 16.00–17.30 WIB.
+- [x] **Arti "term"**: 1 term = 3 bulan (pemilik, 2 Des 2026). Usia minimal 15 tahun (Q&A resmi).
 - [x] **Logo unit** (TK, SD, SMP, SMA, English Now) dari pemilik, 19 Nov 2026 → `assets/jaringan/`. Logo SD & SMA hanya
   200×200 px (cukup untuk tampilan 96 px); bila ada versi lebih besar/SVG, ganti berkasnya dengan nama yang sama.
 - [ ] **Citra beasiswa** (19 Nov 2026): nilai program Rp1.800.000 per term, beasiswa Yayasan Rp1.700.000, kontribusi siswa
@@ -189,8 +191,9 @@ Diurutkan menurut prioritas. Data di bawah **sengaja tidak ditampilkan** sampai 
 - [ ] **Isi tulisan foto kaligrafi** (stok) dicek guru Arab.
 
 **3. Data yang belum ada**
-- [ ] **Jawaban FAQ resmi** (lalu tambahkan ke array `FAQ`): sertifikat? rekaman kelas? lama satu term dalam bulan? daftar
-  level? metode pembayaran? kebijakan bila berhenti di tengah term?
+- [x] **FAQ** kini dari dokumen resmi "Q And A LCDU OPEN REGISTRATION" (maks. 10 di halaman + PDF lengkap
+  `assets/dokumen/LCDU-Tanya-Jawab.pdf`, sumber `tools/faq-pdf/tanya-jawab.html`, buat ulang `python3 tools/buat-faq-pdf.py`).
+- [ ] Belum terjawab: rekaman kelas? daftar level? metode pembayaran? kebijakan bila berhenti di tengah term?
 - [ ] **Bahasa kelas Fitriza Rahma** (Siswa Elementary): isi `bahasa` di `CERITA` (untuk pembatas buku berwarna).
 - [ ] **Link formulir registrasi** (langkah 4 belum bertaut).
 - [ ] **Kontak footer**: `kontak.email`, `kontak.instagram` (URL lengkap), `kontak.alamat` (opsional, kelas online).
@@ -200,7 +203,8 @@ Diurutkan menurut prioritas. Data di bawah **sengaja tidak ditampilkan** sampai 
 - [ ] **Laporan penyaluran dari AWG** — hanya ditautkan bila ada laporan nyata; tidak ada angka dampak di halaman.
 
 **4. Aset**
-- [ ] **Foto asli LCDU** pengganti foto stok (Pengantar, Kenapa, Pilih kelas, panel AWG) dan **potret asli** testimoni/tim.
+- [ ] **Foto asli LCDU** pengganti foto stok (Pengantar, Kenapa, Pilih kelas, panel AWG) dan potret asli testimoni.
+- [ ] **Potret tim**: 130 foto sesi foto Nov 2026 ada di OneDrive admin_lcdu_org (`Picture/LCDU Teachers Nov 2026`), menunggu nama per sesi.
 - [ ] **Berkas vektor logo** resmi (SVG/AI/PDF) dari pembuat logo.
 
 ## Ditunda

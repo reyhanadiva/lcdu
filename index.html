@@ -10,7 +10,7 @@
 <!-- Hero foto: foto malam dimuat lebih awal sesuai orientasi layar (ukuran dipilih browser; rumusnya sama dengan pickWidth di hero/lentera-hd.js) -->
 <link rel="preload" as="image" type="image/avif" href="assets/hero/build/night-tall-750.avif" imagesrcset="assets/hero/build/night-tall-750.avif 750w, assets/hero/build/night-tall-1024.avif 1024w" imagesizes="(min-aspect-ratio: 2/3) 100vw, 66.67vh" media="(orientation: portrait)" fetchpriority="high">
 <link rel="preload" as="image" type="image/avif" href="assets/hero/build/night-wide-v2-1280.avif" imagesrcset="assets/hero/build/night-wide-v2-1280.avif 1280w, assets/hero/build/night-wide-v2-1536.avif 1536w" imagesizes="(min-aspect-ratio: 3/2) 100vw, 150vh" media="(orientation: landscape)" fetchpriority="high">
-<meta name="description" content="Kelas Bahasa Arab &amp; Inggris online dari LCDU (Language Course for Da'wah dan Ummah), untuk dakwah dan umat, dengan beasiswa Yayasan Taqwa Cerdas Kreatif: nilai program Rp1.800.000, kamu membayar Rp100.000 per term (1 semester).">
+<meta name="description" content="Kelas Bahasa Arab &amp; Inggris online dari LCDU (Language Course for Da'wah dan Ummah), untuk dakwah dan umat, dengan beasiswa Yayasan Taqwa Cerdas Kreatif: nilai program Rp1.800.000, kamu membayar Rp100.000 per term (3 bulan).">
 <!-- Font di-host sendiri (woff2 variabel, subset Latin/Arab). Preload: judul hero + teks badan. -->
 <script>document.documentElement.classList.add('js');
 /* bahasa (i18n/i18n.js): pasang lang lebih awal & sembunyikan body sebentar supaya teks Indonesia tidak berkedip */
@@ -428,8 +428,8 @@ main section[id]:not(#hero){scroll-margin-top:calc(env(safe-area-inset-top,0px) 
 .nav-bar{pointer-events:auto;display:flex;align-items:center;gap:6px;padding:6px 6px 6px 18px;border-radius:999px;background:color-mix(in srgb,var(--surface) 58%,transparent);backdrop-filter:blur(8px) saturate(1.8);-webkit-backdrop-filter:blur(8px) saturate(1.8);border:1px solid color-mix(in srgb,#fff 45%,transparent);box-shadow:0 1px 0 color-mix(in srgb,#fff 50%,transparent) inset,0 8px 28px -14px rgba(16,26,61,.35);width:100%;max-width:880px;justify-content:space-between}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .nav-bar{border-color:rgba(255,255,255,.12);box-shadow:0 1px 0 rgba(255,255,255,.1) inset,0 8px 28px -14px rgba(0,0,0,.6)}}
 :root[data-theme="dark"] .nav-bar{border-color:rgba(255,255,255,.12);box-shadow:0 1px 0 rgba(255,255,255,.1) inset,0 8px 28px -14px rgba(0,0,0,.6)}
-.brand{display:flex;align-items:center;text-decoration:none;border-radius:8px}
-.brand img{display:block;height:30px;width:auto}
+.brand{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;text-decoration:none;border-radius:8px}
+.brand img{display:block;height:36px;width:auto}
 /* logo resmi: versi warna di latar terang, versi putih di latar gelap */
 .logo-dark{display:none!important}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .logo-light{display:none!important}:root:not([data-theme="light"]) .logo-dark{display:block!important}}
@@ -448,7 +448,7 @@ main section[id]:not(#hero){scroll-margin-top:calc(env(safe-area-inset-top,0px) 
 .nav.di-hero .nav-bar{background:transparent;border-color:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;max-width:none;padding-left:0}
 @media (min-width:720px){.nav.di-hero .wrap{padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(28px,env(safe-area-inset-right,0px))}}
 @media (max-width:899px){.nav-bar{gap:2px}.nav .bahasa a{min-width:32px;padding:0 .4em;font-size:.76rem}.nav .btn{padding:.5em .9em}}
-.nav.di-hero .brand img{height:34px}
+.nav.di-hero .brand img{height:42px}
 html:root .nav.di-hero .logo-light{display:none!important}
 html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1px 8px rgba(4,8,32,.55))}
 .nav.di-hero .nav-links a{color:#fff;text-shadow:0 1px 10px rgba(4,8,32,.7)}
@@ -642,7 +642,7 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 @media (min-width:900px){.cost{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}}
 .cost-copy{display:grid;gap:clamp(16px,2vw,28px);align-content:center}
 /* label kecil (bukan judul besar): krem lembut #F5DEC1 di merah tua 5,1:1; jarak tegas ke pernyataan */
-.cost-label{font-family:var(--f-body);font-weight:500;font-size:clamp(1.1rem,1rem + .4vw,1.3rem);line-height:1.3;letter-spacing:.01em;color:#F5DEC1;margin-bottom:clamp(12px,2vw,28px)}
+.cost-label{font-family:var(--f-display);font-weight:600;font-size:clamp(1.7rem,1.25rem + 1.5vw,2.6rem);line-height:1.15;letter-spacing:-.005em;color:#F5DEC1;margin-bottom:clamp(12px,2vw,28px)}
 /* frasa kunci: teks tetap putih (6,6:1), aksen kunyit sebagai garis bawah tebal (bukan warna teks: kunyit 4,1:1) */
 .cost-kunci{background:linear-gradient(var(--kunyit),var(--kunyit)) 0 92%/100% .1em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .cost-besar{font-family:var(--f-display);font-weight:700;font-size:clamp(2.8rem,1.4rem + 4.2vw,5.2rem);line-height:.95;letter-spacing:-.035em;text-wrap:balance}
@@ -681,8 +681,6 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 @media (max-width:420px){.receipt{padding-left:16px;padding-right:16px}.rline{font-size:.88rem}}
 @media (max-width:370px){.rline{font-size:.82rem}}
 /* donasi: titik-titik sama seperti baris di atasnya; "(tidak wajib)" baris sendiri di bawah label, tidak terpecah */
-.rline-donasi{row-gap:2px}
-.rline-ket{grid-column:1/-1;grid-row:2;white-space:nowrap;font-size:var(--step--1);color:var(--ink-soft)}
 /* total besar: label di atas, angka besar */
 .rtotal{display:grid;gap:2px;border-top:1px dashed color-mix(in srgb,var(--ink) 45%,transparent);margin-top:10px;padding-top:18px}
 .rtotal span:first-child{font-weight:700;font-size:.95rem}
@@ -743,7 +741,11 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 .side-ar .cls-fokus{justify-content:end}
 .side-ar .cls-fokus>li{padding-left:0;padding-right:1.6em}
 .side-ar .cls-fokus>li::before{left:auto;right:0;transform:scaleX(-1)}
-.sched{display:grid;gap:14px}
+.jadwal{display:grid;gap:8px;margin:0;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent);font-variant-numeric:tabular-nums}
+.jadwal div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .7em}
+.jadwal dt{font-size:.78rem;font-weight:700;letter-spacing:.02em;color:var(--ink-soft);min-width:5.2em}
+.jadwal dd{margin:0;font-size:1.02rem;font-weight:600;color:var(--ink)}
+.side-ar .jadwal div{justify-content:end}
 .track{display:grid;gap:8px}
 .track-label{font-size:.9rem;color:var(--ink-soft);font-variant-numeric:tabular-nums}
 .track-label b{color:var(--ink);margin-right:.35em}
@@ -849,13 +851,12 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 /* ===== AMANAH BEASISWA (sesi 19 Nov, revisi "jangan corny"): judul + pengantar | tiga ketentuan bernomor Arab ===== */
 .amanah{padding-top:calc(var(--jarak-section) * 1.2)}
 .amanah-grid{display:grid;gap:clamp(28px,4vw,64px)}
-@media (min-width:1000px){.amanah-grid{grid-template-columns:5fr 7fr;align-items:start}}
+@media (min-width:1000px){.amanah-grid{grid-template-columns:6fr 6fr;align-items:start}}
 .amanah-kiri{display:grid;gap:16px;align-content:start;max-width:46ch}
 @media (min-width:1000px){.amanah-kiri{position:sticky;top:110px}}
-.amanah-judul{font-family:var(--f-display);font-weight:700;font-size:clamp(2.5rem,1.6rem + 3.2vw,4.6rem);line-height:1;letter-spacing:-.03em;text-wrap:balance}
+.amanah-judul{font-family:var(--f-display);font-weight:700;font-size:clamp(2.1rem,1.4rem + 2.3vw,3.5rem);line-height:1.06;letter-spacing:-.025em;text-wrap:balance}
 .amanah-kunci{color:var(--zamrud-ink);font-style:italic}
 .amanah-lead{font-size:var(--step-1);line-height:1.55;color:var(--ink-soft)}
-.amanah-label{font-size:.82rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--zamrud-ink)}
 .ketentuan{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--line)}
 .ketentuan li{display:grid;grid-template-columns:clamp(36px,4vw,52px) minmax(0,1fr);gap:clamp(12px,1.6vw,20px);align-items:baseline;padding:clamp(16px,2vw,24px) 0;border-bottom:1px solid var(--line)}
 .ketentuan-no{font-family:var(--f-ar);font-weight:700;font-size:clamp(1.6rem,1.2rem + 1.2vw,2.3rem);line-height:1;color:var(--zamrud-ink);text-align:center}
@@ -1214,7 +1215,8 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 /* keterangan jumlah hasil: HP di bawah kotak cari (tanpa tempat saat kosong); ≥ 700px melayang di bawah kotak cari */
 .faq-alat .faq-info{min-height:0;margin-top:6px}.faq-alat .faq-info:empty{margin-top:0}
 @media (min-width:700px){.faq-alat .faq-info{position:absolute;left:0;top:100%}}
-.faq-bantu{font-size:var(--step--1);color:var(--ink-soft)}
+.faq-bantu{display:grid;gap:10px;font-size:var(--step--1);color:var(--ink-soft)}
+.faq-unduh{display:inline-flex!important;align-items:center;gap:6px}.faq-unduh svg{flex:none;width:18px;height:18px}
 .faq-bantu a{display:inline-block;padding:10px 0;margin:-10px 0;color:var(--ink);font-weight:700;text-decoration-thickness:1.5px;text-underline-offset:.2em}
 /* ≥ 700px: judul, lalu SATU baris alat di bawahnya: kotak cari (kiri, rata dengan judul) + bantuan di sampingnya.
    (Sesi "laci hidup" sempat menaruh cari di kanan atas, melayang di atas judul → aneh menurut pemilik.) */
@@ -1393,43 +1395,6 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
    struk Biaya (struk putih tegak bersobek bawah). donasi.siapTayang = false → lembar diganti satu kalimat + WhatsApp. */
 .donate-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,48px)}
 .donate-kepala{display:grid;gap:16px;max-width:60ch}
-.alur{--alur-c:color-mix(in srgb,var(--ink) 55%,transparent);--g:24px;position:relative;list-style:none;margin:0;padding:0;display:grid;gap:var(--g)}
-/* ruas benang: dari pusat lentera ini (11px) ke pusat lentera berikutnya → tidak pernah melewati lentera terakhir */
-.alur-simpul:not(:last-child)::before{content:"";position:absolute;left:8px;top:11px;width:6px;height:calc(100% + var(--g));background:var(--alur-c);
-  -webkit-mask:var(--orn-benang) 0 0/6px 12px repeat-y;mask:var(--orn-benang) 0 0/6px 12px repeat-y;transform-origin:50% 0}
-.alur-simpul{position:relative;display:flex;align-items:flex-start;gap:16px;min-height:22px;font-weight:700;font-size:var(--step-0)}
-.alur-judul{margin:0 0 18px;font-family:var(--f-display);font-weight:700;font-size:var(--step-1);line-height:1.15}
-.alur-teks{display:grid;gap:3px;padding-top:1px}
-.alur-teks small{font-family:var(--f-body);font-weight:500;font-size:var(--step--1);line-height:1.45;color:var(--ink-soft)}
-/* panah arah aliran di antara simpul (di atas garis benang): ke bawah saat tegak, ke kanan saat mendatar */
-.alur-simpul:not(:last-child)::after{content:"";position:absolute;z-index:1;left:6px;top:calc(11px + (100% + var(--g)) / 2 - 4px);border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid var(--kunyit)}
-.alur-simpul .lentera-tanda{position:relative;z-index:1;flex:none;left:auto;top:auto;width:22px;height:22px;display:grid;place-items:center}
-.alur-simpul .lt-cahaya,.alur-simpul .lt-inti{display:block;left:2px;top:2px}
-.alur-simpul .lt-cahaya{left:-29px;top:-29px}
-.alur-simpul:last-child .orn-leaf{display:inline-block;vertical-align:-2px;width:18px;height:18px;color:var(--logo-hijau);transform:scale(0);transform-origin:0 100%}
-.alur.nyala .alur-simpul:last-child .orn-leaf{transform:none}
-.gerak .alur .lt-cahaya,.gerak .alur .lt-inti::after{transition:opacity .6s var(--ease-menyala) calc(var(--i) * 260ms)}
-.gerak .alur-simpul:last-child .orn-leaf{transition:transform .5s var(--ease-muncul) 1s}
-.gerak .alur-simpul::before{transform:scaleY(0);transition:transform .45s var(--ease-menyala) calc(var(--i) * 260ms + 120ms)}
-.gerak .alur-simpul::after{opacity:0;transition:opacity .3s ease calc(var(--i) * 260ms + 380ms)}
-.gerak .alur.nyala .alur-simpul::before{transform:none}
-.gerak .alur.nyala .alur-simpul::after{opacity:1}
-/* desktop lebar: alur tegak di kiri, lembar setoran di kanan (tidak ada ruang kosong lebar di samping lembar) */
-@media (min-width:1100px){
-  .donate-bawah{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(40px,6vw,104px);align-items:center}
-  .alur{--g:30px}
-  .alur-judul{margin-bottom:24px}
-  .alur-simpul{font-family:var(--f-display);font-size:var(--step-1);gap:20px}
-  .donate-bawah .donate-grid{grid-template-columns:minmax(0,1fr)}
-}
-@media (min-width:900px) and (max-width:1099px){
-  .donate-bawah{display:grid;gap:clamp(28px,4vw,48px)}
-  .alur{grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
-  .alur-simpul{flex-direction:column;align-items:flex-start;gap:12px;padding-right:16px}
-  .alur-simpul:not(:last-child)::before{left:11px;top:8px;width:100%;height:6px;transform-origin:0 50%;-webkit-mask:var(--orn-benang-x) 0 0/12px 6px repeat-x;mask:var(--orn-benang-x) 0 0/12px 6px repeat-x}
-  .gerak .alur-simpul::before{transform:scaleX(0)}
-  .alur-simpul:not(:last-child)::after{left:calc(11px + 50% - 4px);top:6px;border:5px solid transparent;border-right:0;border-left:8px solid var(--kunyit)}
-}
 /* panel AWG: blok lebar bernuansa malam; foto stok ilustrasi + scrim gelap hangat; teks putih (kontras ≥ 7:1 di atas scrim) */
 .awg-panel{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(260px,26vw,340px);display:grid;align-items:end;border-radius:4px;color:#F3EFE8;
   box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 18%,transparent)}
@@ -1446,10 +1411,13 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 .awg-tautan{justify-self:start;margin-top:4px;padding:10px 0;margin-bottom:-10px;font-weight:700;color:var(--kunyit);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em}
 .awg-tautan:hover{color:#FFE7B0}
 .awg-ket{position:absolute;right:12px;bottom:10px;font-size:.75rem;color:rgba(243,239,232,.8);text-shadow:0 1px 4px rgba(0,0,0,.6)}
-@media (max-width:899px){.donate-bawah{display:grid;gap:22px}}
 @media (max-width:899px){.awg-panel::before{background:linear-gradient(0deg,rgba(20,18,15,.94) 0%,rgba(20,18,15,.85) 55%,rgba(20,18,15,.45) 100%)}}
-@media (min-width:900px){.donate-grid{grid-template-columns:minmax(0,600px)}}
 .donate-grid{display:grid;gap:clamp(28px,4vw,48px)}
+@media (min-width:900px){.donate-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,4vw,56px);row-gap:0;align-items:stretch}.donate-grid .donate-tunda{grid-column:1/-1}
+  /* baris isi kedua lembar sejajar (kepala, keterangan, rekening, tombol) walau panjang keterangan berbeda */
+  @supports (grid-template-rows:subgrid){.donate-grid .setoran{grid-row:span 4;grid-template-rows:subgrid;row-gap:18px}}}
+.setoran-tujuan{font-size:var(--step-0);line-height:1.5;color:var(--ink-soft);max-width:46ch}
+.setoran .acct-row{align-self:end}
 /* lembar setoran */
 .setoran{--ink:#10163A;--ink-soft:#4B4F63;--paper:#F4ECDD;position:relative;margin-left:12px;padding:clamp(22px,3vw,30px) clamp(20px,3vw,32px) clamp(22px,3vw,28px) clamp(24px,3vw,36px);
   background:var(--paper);color:var(--ink);border-radius:0 3px 3px 0;box-shadow:0 22px 40px -24px rgba(0,0,0,.7);display:grid;gap:18px}
@@ -1476,8 +1444,6 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 @media (max-width:899px){
   .donate-wrap,.donate-grid{gap:22px}
   .donate-kepala{gap:12px}
-  .alur{--g:20px}
-  .alur-simpul{font-size:.95rem}
   .setoran{gap:12px;padding:18px 16px 16px 26px}
   .setoran-kepala{padding-bottom:8px}
   .setoran dl{gap:9px}
@@ -1485,7 +1451,6 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
   .acct-row{gap:8px}
   .acct-row .btn{min-height:44px;padding:.6em 1.05em;font-size:.95rem}
 }
-@media (prefers-reduced-motion: reduce){.alur-simpul::before,.alur-simpul::after,.alur .lt-cahaya,.alur .lt-inti::after,.alur .orn-leaf{transition:none!important}}
 
 /* ===== FOOTER: penutup cerita =====
    Tanpa penampung kosong: Instagram, alamat & mitra hanya tampil bila ada di site-config.js (kontak.*, mitra[]).
@@ -1544,10 +1509,9 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 @media (max-width:599px){.foot-grid>:nth-child(2),.foot-grid>:nth-child(4){grid-column:1/-1}
   .foot-grid>:nth-child(2) .foot-links{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px}}
 .foot-id{grid-column:1/-1;display:grid;gap:10px;align-content:start;max-width:36ch}
-.foot-id img{display:block;width:120px;height:auto}
+.foot-id img{display:block;width:165px;height:auto}
 .foot-nama{font-family:var(--f-display);font-weight:600;font-size:1.05rem;line-height:1.3;text-wrap:balance}
 .foot-desk{text-wrap:pretty;font-size:var(--step--1);line-height:1.6;color:var(--ink-soft)}
-.foot-tagline{font-family:var(--f-display);font-style:italic;font-weight:600;color:var(--zamrud-ink)}
 /* HP: Jelajahi di kiri (dua baris), Hubungi kami & Jaringan bertumpuk di kanan */
 /* HP: Hubungi kami selebar penuh tepat di bawah identitas (alamat & nomor tidak terlipat), lalu Jelajahi | Jaringan */
 @media (max-width:899px){.foot-grid>:nth-child(3){grid-column:1/-1;order:1}.foot-grid>:nth-child(2){order:2}.foot-grid>:nth-child(4){order:3}}
@@ -1628,7 +1592,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
 <header class="nav" data-fase="pagi">
   <div class="wrap">
     <nav class="nav-bar" aria-label="Navigasi utama">
-      <a class="brand" href="#top"><img class="logo-light" src="assets/brand/web/lcdu-lockup-color-240.png" width="90" height="30" alt="LCDU"><img class="logo-dark" src="assets/brand/web/lcdu-lockup-white-240.png" width="90" height="30" alt="LCDU"></a>
+      <a class="brand" href="#top"><img class="logo-light" src="assets/brand/web/lcdu-mark-color-96h.png" srcset="assets/brand/web/lcdu-mark-color-128h.png 2x" width="23" height="36" alt="LCDU"><img class="logo-dark" src="assets/brand/web/lcdu-mark-white-96h.png" srcset="assets/brand/web/lcdu-mark-white-128h.png 2x" width="23" height="36" alt="LCDU"></a>
       <ul class="nav-links">
         <li><a href="#kelas">Kelas</a></li>
         <li><a href="#biaya">Beasiswa</a></li>
@@ -1712,38 +1676,38 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
   <div class="wrap why-wrap">
     <div class="why-grid">
       <div class="why-stage" aria-hidden="true">
-          <figure class="frame-arch on" data-i="0"><picture><source type="image/avif" srcset="assets/photos/menulis-480.avif 480w, assets/photos/menulis-960.avif 960w" sizes="(min-width:960px) 34vw, 1px"><img src="assets/photos/menulis-960.webp" srcset="assets/photos/menulis-480.webp 480w, assets/photos/menulis-960.webp 960w" sizes="(min-width:960px) 34vw, 1px" alt="" loading="lazy" decoding="async"></picture></figure>
-          <figure class="frame-arch" data-i="1"><picture><source type="image/avif" srcset="assets/photos/kelas-online-480.avif 480w, assets/photos/kelas-online-960.avif 960w" sizes="(min-width:960px) 34vw, 1px"><img src="assets/photos/kelas-online-960.webp" srcset="assets/photos/kelas-online-480.webp 480w, assets/photos/kelas-online-960.webp 960w" sizes="(min-width:960px) 34vw, 1px" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"></picture></figure>
-          <figure class="frame-arch" data-i="2"><picture><source type="image/avif" srcset="assets/photos/guru-papan-480.avif 480w, assets/photos/guru-papan-960.avif 960w" sizes="(min-width:960px) 34vw, 1px"><img src="assets/photos/guru-papan-960.webp" srcset="assets/photos/guru-papan-480.webp 480w, assets/photos/guru-papan-960.webp 960w" sizes="(min-width:960px) 34vw, 1px" alt="" loading="lazy" decoding="async" style="object-position:45% 70%"></picture></figure>
-          <figure class="frame-arch" data-i="3"><picture><source type="image/avif" srcset="assets/photos/quran-rehal-480.avif 480w, assets/photos/quran-rehal-960.avif 960w" sizes="(min-width:960px) 34vw, 1px"><img src="assets/photos/quran-rehal-960.webp" srcset="assets/photos/quran-rehal-480.webp 480w, assets/photos/quran-rehal-960.webp 960w" sizes="(min-width:960px) 34vw, 1px" alt="" loading="lazy" decoding="async"></picture></figure>
-          <span class="why-ar on" lang="ar" data-i="0">مَنْهَج</span>
-          <span class="why-ar" lang="ar" data-i="1">عَنْ بُعْد</span>
-          <span class="why-ar" lang="ar" data-i="2">مُعَلِّم</span>
-          <span class="why-ar" lang="ar" data-i="3">القُرْآن</span>
+          <figure class="frame-arch on" data-i="0"><picture><source type="image/avif" srcset="assets/photos/quran-rehal-480.avif 480w, assets/photos/quran-rehal-960.avif 960w" sizes="(min-width:960px) 34vw, 1px"><img src="assets/photos/quran-rehal-960.webp" srcset="assets/photos/quran-rehal-480.webp 480w, assets/photos/quran-rehal-960.webp 960w" sizes="(min-width:960px) 34vw, 1px" alt="" loading="lazy" decoding="async"></picture></figure>
+          <figure class="frame-arch" data-i="1"><picture><source type="image/avif" srcset="assets/photos/menulis-480.avif 480w, assets/photos/menulis-960.avif 960w" sizes="(min-width:960px) 34vw, 1px"><img src="assets/photos/menulis-960.webp" srcset="assets/photos/menulis-480.webp 480w, assets/photos/menulis-960.webp 960w" sizes="(min-width:960px) 34vw, 1px" alt="" loading="lazy" decoding="async"></picture></figure>
+          <figure class="frame-arch" data-i="2"><picture><source type="image/avif" srcset="assets/photos/kelas-online-480.avif 480w, assets/photos/kelas-online-960.avif 960w" sizes="(min-width:960px) 34vw, 1px"><img src="assets/photos/kelas-online-960.webp" srcset="assets/photos/kelas-online-480.webp 480w, assets/photos/kelas-online-960.webp 960w" sizes="(min-width:960px) 34vw, 1px" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"></picture></figure>
+          <figure class="frame-arch" data-i="3"><picture><source type="image/avif" srcset="assets/photos/guru-papan-480.avif 480w, assets/photos/guru-papan-960.avif 960w" sizes="(min-width:960px) 34vw, 1px"><img src="assets/photos/guru-papan-960.webp" srcset="assets/photos/guru-papan-480.webp 480w, assets/photos/guru-papan-960.webp 960w" sizes="(min-width:960px) 34vw, 1px" alt="" loading="lazy" decoding="async" style="object-position:45% 70%"></picture></figure>
+          <span class="why-ar on" lang="ar" data-i="0">القُرْآن</span>
+          <span class="why-ar" lang="ar" data-i="1">مَنْهَج</span>
+          <span class="why-ar" lang="ar" data-i="2">عَنْ بُعْد</span>
+          <span class="why-ar" lang="ar" data-i="3">مُعَلِّم</span>
       </div>
       <div class="why-kanan">
       <h2 class="why-h" id="why-h" data-judul>Kenapa LCDU?</h2>
       <div class="geser why-geser" data-geser="(max-width: 959px)" data-geser-nama="Alasan memilih LCDU">
       <ol class="why-list geser-jalur" data-geser-jalur>
         <li class="why-item geser-slide" data-geser-slide>
+          <div class="why-media" aria-hidden="true"><figure class="frame-arch"><picture><source type="image/avif" srcset="assets/photos/quran-rehal-480.avif 480w, assets/photos/quran-rehal-960.avif 960w" sizes="(min-width:960px) 1px, 76vw"><img src="assets/photos/quran-rehal-960.webp" srcset="assets/photos/quran-rehal-480.webp 480w, assets/photos/quran-rehal-960.webp 960w" sizes="(min-width:960px) 1px, 76vw" alt="" loading="lazy" decoding="async"></picture></figure><span class="why-ar" lang="ar">القُرْآن</span></div>
+          <h3 class="why-judul">Atmosfer Islami</h3>
+          <p>Kelas diawali dengan tilawah, dan kegiatannya diisi dengan diskusi.</p>
+        </li>
+        <li class="why-item geser-slide" data-geser-slide>
           <div class="why-media" aria-hidden="true"><figure class="frame-arch"><picture><source type="image/avif" srcset="assets/photos/menulis-480.avif 480w, assets/photos/menulis-960.avif 960w" sizes="(min-width:960px) 1px, 76vw"><img src="assets/photos/menulis-960.webp" srcset="assets/photos/menulis-480.webp 480w, assets/photos/menulis-960.webp 960w" sizes="(min-width:960px) 1px, 76vw" alt="" loading="lazy" decoding="async"></picture></figure><span class="why-ar" lang="ar">مَنْهَج</span></div>
-          <h3 class="why-judul">Kurikulum internasional</h3>
-          <p>Materi mengikuti kurikulum internasional, disesuaikan dengan level kamu.</p>
+          <h3 class="why-judul">Kurikulum berstandar internasional</h3>
+          <p>Materi mengikuti kurikulum internasional, disesuaikan dengan kebutuhan siswa.</p>
         </li>
         <li class="why-item geser-slide" data-geser-slide>
           <div class="why-media" aria-hidden="true"><figure class="frame-arch"><picture><source type="image/avif" srcset="assets/photos/kelas-online-480.avif 480w, assets/photos/kelas-online-960.avif 960w" sizes="(min-width:960px) 1px, 76vw"><img src="assets/photos/kelas-online-960.webp" srcset="assets/photos/kelas-online-480.webp 480w, assets/photos/kelas-online-960.webp 960w" sizes="(min-width:960px) 1px, 76vw" alt="" loading="lazy" decoding="async" style="object-position:50% 40%"></picture></figure><span class="why-ar" lang="ar">عَنْ بُعْد</span></div>
-          <h3 class="why-judul">Kelas online yang rapi</h3>
-          <p>Tatap muka lewat Zoom. Materi, tugas, dan link kelas tersimpan rapi di Canvas LMS.</p>
+          <h3 class="why-judul">Kelas online terintegrasi</h3>
+          <p>Tatap muka lewat Zoom. Materi, tugas, dan link kelas tersimpan rapi di LMS Canvas.</p>
         </li>
         <li class="why-item geser-slide" data-geser-slide>
           <div class="why-media" aria-hidden="true"><figure class="frame-arch"><picture><source type="image/avif" srcset="assets/photos/guru-papan-480.avif 480w, assets/photos/guru-papan-960.avif 960w" sizes="(min-width:960px) 1px, 76vw"><img src="assets/photos/guru-papan-960.webp" srcset="assets/photos/guru-papan-480.webp 480w, assets/photos/guru-papan-960.webp 960w" sizes="(min-width:960px) 1px, 76vw" alt="" loading="lazy" decoding="async" style="object-position:45% 70%"></picture></figure><span class="why-ar" lang="ar">مُعَلِّم</span></div>
           <h3 class="why-judul">Guru tersertifikasi</h3>
-          <p>Guru ramah dan bersertifikat Cambridge: TKT, CELTA, hingga DELTA.</p>
-        </li>
-        <li class="why-item geser-slide" data-geser-slide>
-          <div class="why-media" aria-hidden="true"><figure class="frame-arch"><picture><source type="image/avif" srcset="assets/photos/quran-rehal-480.avif 480w, assets/photos/quran-rehal-960.avif 960w" sizes="(min-width:960px) 1px, 76vw"><img src="assets/photos/quran-rehal-960.webp" srcset="assets/photos/quran-rehal-480.webp 480w, assets/photos/quran-rehal-960.webp 960w" sizes="(min-width:960px) 1px, 76vw" alt="" loading="lazy" decoding="async"></picture></figure><span class="why-ar" lang="ar">القُرْآن</span></div>
-          <h3 class="why-judul">Dibuka dengan Al-Qur'an</h3>
-          <p>Setiap pertemuan diawali membaca dan mendiskusikan ayat Al-Qur'an.</p>
+          <p>Guru ramah dan tersertifikasi Cambridge: TKT, CELTA, hingga DELTA.</p>
         </li>
       </ol>
       </div>
@@ -1777,10 +1741,10 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
           <p class="side-desc">Belajar bersama guru profesional sesuai level kamu. Porsi terbesar untuk berbicara (speaking), dengan grammar yang tetap dibahas tuntas.</p>
           <div class="side-info">
             <ul class="orn-list cls-fokus" aria-label="Fokus belajar kelas Inggris"><li>Speaking</li><li>Grammar</li><li>Listening</li><li>Writing</li></ul>
-            <div class="sched">
-              <div class="track"><p class="track-label"><b>Weekday</b> 16.00–17.30 WIB</p><ul class="days" aria-label="Hari kelas weekday"><li class="day on"><span aria-hidden="true">Sen</span><span class="sr-only">Senin, kelas Inggris</span></li><li class="day" aria-hidden="true">Sel</li><li class="day on"><span aria-hidden="true">Rab</span><span class="sr-only">Rabu, kelas Inggris</span></li><li class="day" aria-hidden="true">Kam</li><li class="day" aria-hidden="true">Jum</li><li class="day" aria-hidden="true">Sab</li><li class="day" aria-hidden="true">Min</li></ul></div>
-              <div class="track"><p class="track-label"><b>Weekend</b> 13.00–16.00 WIB</p><ul class="days" aria-label="Hari kelas weekend"><li class="day" aria-hidden="true">Sen</li><li class="day" aria-hidden="true">Sel</li><li class="day" aria-hidden="true">Rab</li><li class="day" aria-hidden="true">Kam</li><li class="day" aria-hidden="true">Jum</li><li class="day on"><span aria-hidden="true">Sab</span><span class="sr-only">Sabtu, kelas Inggris</span></li><li class="day" aria-hidden="true">Min</li></ul></div>
-            </div>
+            <dl class="jadwal" aria-label="Jadwal kelas Inggris">
+              <div><dt>Weekday</dt><dd>Senin &amp; Rabu, 16.00–17.30 WIB</dd></div>
+              <div><dt>Weekend</dt><dd>Sabtu, 12.30–15.15 WIB</dd></div>
+            </dl>
           </div>
         </div>
         <!-- FOTO STOK SEMENTARA (Inggris): ganti dengan foto kelas asli LCDU -->
@@ -1798,10 +1762,9 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
           <p class="side-desc">Belajar bersama guru profesional sesuai level kamu. Banyak latihan percakapan (muhadatsah), dengan kaidah bahasa (nahwu) yang tetap dipelajari.</p>
           <div class="side-info">
             <ul class="orn-list cls-fokus" aria-label="Fokus belajar kelas Arab"><li>Muhadatsah</li><li>Nahwu</li><li>Mufradat</li><li>Qira'ah</li></ul>
-            <div class="sched">
-              <div class="track"><p class="track-label"><b>Weekday</b> 16.00–17.30 WIB</p><ul class="days" aria-label="Hari kelas weekday"><li class="day" aria-hidden="true">Sen</li><li class="day on"><span aria-hidden="true">Sel</span><span class="sr-only">Selasa, kelas Arab</span></li><li class="day" aria-hidden="true">Rab</li><li class="day on"><span aria-hidden="true">Kam</span><span class="sr-only">Kamis, kelas Arab</span></li><li class="day" aria-hidden="true">Jum</li><li class="day" aria-hidden="true">Sab</li><li class="day" aria-hidden="true">Min</li></ul></div>
-              <div class="track"><p class="track-label"><b>Weekend</b> 13.00–16.00 WIB</p><ul class="days" aria-label="Hari kelas weekend"><li class="day" aria-hidden="true">Sen</li><li class="day" aria-hidden="true">Sel</li><li class="day" aria-hidden="true">Rab</li><li class="day" aria-hidden="true">Kam</li><li class="day" aria-hidden="true">Jum</li><li class="day on"><span aria-hidden="true">Sab</span><span class="sr-only">Sabtu, kelas Arab</span></li><li class="day" aria-hidden="true">Min</li></ul></div>
-            </div>
+            <dl class="jadwal" aria-label="Jadwal kelas Arab">
+              <div><dt>Weekday</dt><dd>Selasa &amp; Kamis, 16.00–17.30 WIB</dd></div>
+            </dl>
           </div>
         </div>
         <!-- FOTO STOK SEMENTARA (Arab): ganti dengan foto kelas asli LCDU -->
@@ -1831,8 +1794,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
           <div class="receipt-head"><b>LCDU<span class="sr-only">,</span></b><span>Rincian beasiswa</span></div>
           <div class="rline rline-nilai"><span>Nilai program per term</span><span><s>Rp1.800.000</s></span></div>
           <div class="rline rline-beasiswa"><span>Beasiswa Yayasan</span><span>−Rp1.700.000</span></div>
-          <div class="rline rline-donasi"><span>Donasi untuk Palestina</span><span>sebebasnya</span><small class="rline-ket">(tidak wajib)</small></div>
-          <div class="rtotal"><span>Kamu membayar per term (semester)</span><span>Rp100.000</span></div>
+          <div class="rtotal"><span>Kamu membayar per term (3 bulan)</span><span>Rp100.000</span></div>
           <p class="receipt-foot"><i class="orn-band" aria-hidden="true"></i><span lang="ar">جَزَاكُمُ اللّٰهُ خَيْرًا</span>Sisanya, bayar dengan kesungguhan.</p>
         </div>
       </div>
@@ -1853,12 +1815,11 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
 <section data-lentera class="band amanah" id="amanah" aria-labelledby="amanah-h">
   <div class="wrap amanah-grid">
     <div class="amanah-kiri">
-      <h2 class="amanah-judul" id="amanah-h" data-judul>Beasiswa ini <span class="amanah-kunci">amanah.</span></h2>
-      <p class="amanah-lead">Beasiswa LCDU diberikan untuk pelajar yang siap menempuh satu term dengan sungguh-sungguh.</p>
+      <h2 class="amanah-judul" id="amanah-h" data-judul>Beasiswa ini adalah <span class="amanah-kunci">amanah</span> yang kami titipkan untukmu.</h2>
+      <p class="amanah-lead">Beasiswa LCDU kami berikan kepada teman-teman yang siap belajar sepenuh hati selama satu term, dan mau ikut berkontribusi agar program LCDU terus berjalan dengan baik.</p>
     </div>
     <div class="amanah-kanan">
-      <p class="amanah-label" id="ketentuan-h">Ketentuan beasiswa</p>
-      <ol class="ketentuan" aria-labelledby="ketentuan-h">
+      <ol class="ketentuan" aria-label="Ketentuan beasiswa">
         <li data-muncul style="--d:0ms"><span class="ketentuan-no" aria-hidden="true">١</span><div><h3>Mengerjakan Placement Test secara mandiri</h3><p>Dalam sekali duduk, tanpa penerjemah otomatis atau bantuan orang lain. Hasilnya menentukan kelasmu.</p></div></li>
         <li data-muncul style="--d:90ms"><span class="ketentuan-no" aria-hidden="true">٢</span><div><h3>Membayar kontribusi setiap term</h3><p>Pembayaran pertama dilakukan saat registrasi. Sisa nilai program ditanggung beasiswa Yayasan.</p></div></li>
         <li data-muncul style="--d:180ms"><span class="ketentuan-no" aria-hidden="true">٣</span><div><h3>Mengikuti kelas sampai term selesai</h3><p>Beasiswa berlaku untuk satu term penuh.</p></div></li>
@@ -1872,7 +1833,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
     <div class="gabung-judul">
       <h2 class="h2" id="req-h" data-judul>Cara bergabung</h2>
       <!-- (D) syarat: empat fakta yang sama dengan checklist lama (usia, Al-Qur'an, perangkat, konsisten); frasa kunci tebal -->
-      <p class="gabung-syarat">Syarat penerima beasiswa: <b>usia 16+</b>, <b>bisa membaca Al-Qur'an</b>, <b>punya laptop atau HP</b>, <b>mengikuti Placement Test</b>, dan <b>siap konsisten sampai term selesai</b>.</p>
+      <p class="gabung-syarat">Syarat penerima beasiswa: <b>usia 15+</b>, <b>bisa membaca Al-Qur'an</b>, <b>punya laptop atau HP</b>, <b>mengikuti Placement Test</b>, dan <b>siap konsisten sampai term selesai</b>.</p>
     </div>
   </div>
 
@@ -1987,7 +1948,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
       <div class="tim-layar" id="tim-layar" aria-hidden="true"></div>
       <figure class="tim-sorot" id="tim-sorot" aria-live="polite"></figure>
       <div class="tim-galeri" id="tim-galeri">
-        <div class="tim-kelompok"><ul class="tim-wajah" data-k="mgmt" aria-labelledby="tk-mgmt"></ul><h3 class="tim-label" id="tk-mgmt">Pengelola</h3></div>
+        <div class="tim-kelompok"><ul class="tim-wajah" data-k="mgmt" aria-labelledby="tk-mgmt"></ul><h3 class="tim-label" id="tk-mgmt">Komite LCDU</h3></div>
         <div class="tim-kelompok"><ul class="tim-wajah" data-k="en" aria-labelledby="tk-en"></ul><h3 class="tim-label" id="tk-en">Guru Bahasa Inggris</h3></div>
         <div class="tim-kelompok"><ul class="tim-wajah" data-k="ar" aria-labelledby="tk-ar"></ul><h3 class="tim-label" id="tk-ar">Guru Bahasa Arab <span class="tim-ar" lang="ar" aria-hidden="true">مُعَلِّم</span></h3></div>
       </div>
@@ -2005,7 +1966,10 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
       <label class="faq-cari"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only">Cari pertanyaan</span><input type="search" id="faq-q" placeholder="Cari, mis. biaya, jadwal, tes" autocomplete="off" enterkeyhint="search" aria-controls="faq-tab"></label>
       <p class="faq-info" id="faq-info" aria-live="polite"></p>
     </div>
-    <p class="faq-bantu">Pertanyaanmu belum ada di sini? <a href="https://wa.me/628196009333" data-wa="umum" target="_blank" rel="noopener">Tanya Admin lewat WhatsApp</a></p>
+    <div class="faq-bantu">
+      <p>Pertanyaanmu belum ada di sini? <a href="https://wa.me/628196009333" data-wa="umum" target="_blank" rel="noopener">Tanya Admin lewat WhatsApp</a></p>
+      <p><a class="faq-unduh" href="assets/dokumen/LCDU-Tanya-Jawab.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unduh tanya jawab lengkap (PDF)</a></p>
+    </div>
     </div>
     <div class="faq-kanan">
     <!-- laci kartu indeks: kartu terpilih terangkat di atas laci; tab semua pertanyaan di dalam laci (pola ARIA tabs) -->
@@ -2021,7 +1985,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
         <path d="M24 64 Q38 56 52 64" fill="none" stroke="#8C6E22" stroke-width="1.6"/>
         <rect x="15" y="103" width="46" height="7" rx="2" fill="#8C6E22"/><path d="M24 110h28l-8 14h-12z" fill="#A8862E"/><path d="M38 124v14" stroke="#A8862E" stroke-width="2"/><circle cx="38" cy="141" r="3" fill="#A8862E"/></svg></span>
         <div class="laci-dalam" role="tablist" aria-label="Pertanyaan" id="faq-tab"></div>
-        <div class="laci-depan" aria-hidden="true"><i class="orn-band orn-band--sempit laci-pita"></i><span class="laci-plat"><b>Yang sering ditanyakan</b><small>LCDU · 9 kartu</small></span><span class="laci-tarik"></span></div>
+        <div class="laci-depan" aria-hidden="true"><i class="orn-band orn-band--sempit laci-pita"></i><span class="laci-plat"><b>Yang sering ditanyakan</b><small>LCDU · 10 kartu</small></span><span class="laci-tarik"></span></div>
       </div>
     </div>
     </div>
@@ -2062,8 +2026,8 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
 <section data-lentera="zaitun" class="band donate" id="donasi" aria-labelledby="don-h">
   <div class="wrap donate-wrap">
     <div class="donate-kepala">
-      <h2 class="h2" id="don-h" data-judul>Donasi untuk Palestina</h2>
-      <p class="lede">Donasi bersifat sukarela dan terpisah dari biaya kelas. Donasi disalurkan melalui Aqsa Working Group (AWG).</p>
+      <h2 class="h2" id="don-h" data-judul>Ikut berdonasi</h2>
+      <p class="lede">Donasi bersifat sukarela dan terpisah dari kontribusi kelas. Ada dua pilihan: untuk Palestina dan untuk pengembangan LCDU.</p>
     </div>
     <!-- Panel AWG. Kalimat HANYA dari fakta di aqsaworkinggroup.com (Profile & pernyataan 21 Agu: berdiri 21 Agustus 2008,
          Jakarta; mewadahi upaya kaum muslimin untuk pembebasan Masjid Al-Aqsa & kemerdekaan Palestina; fokus sosial, edukasi,
@@ -2079,32 +2043,38 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
       </div>
       <small class="awg-ket">Foto ilustrasi</small>
     </div>
-    <div class="donate-bawah">
-    <div class="alur-wadah">
-    <h3 class="alur-judul" id="alur-h">Ke mana donasimu mengalir?</h3>
-    <ol class="alur" id="alur" aria-labelledby="alur-h">
-      <li class="alur-simpul" style="--i:0"><span class="lentera-tanda" aria-hidden="true"><i class="lt-cahaya"></i><i class="lt-inti"></i></span><span class="alur-teks"><b>Kamu berdonasi</b><small>Transfer ke rekening Yayasan di lembar setoran.</small></span></li>
-      <li class="alur-simpul" style="--i:1"><span class="lentera-tanda" aria-hidden="true"><i class="lt-cahaya"></i><i class="lt-inti"></i></span><span class="alur-teks"><b>Masuk ke rekening Yayasan</b><small><span data-cfg-text="rekening.bank">Bank Muamalat</span>, a.n. <span data-cfg-text="rekening.atasNama">Yayasan Taqwa Cerdas Kreatif</span></small></span></li>
-      <li class="alur-simpul" style="--i:2"><span class="lentera-tanda" aria-hidden="true"><i class="lt-cahaya"></i><i class="lt-inti"></i></span><span class="alur-teks"><b>Disalurkan melalui AWG</b><small>Aqsa Working Group</small></span></li>
-      <li class="alur-simpul" style="--i:3"><span class="lentera-tanda" aria-hidden="true"><i class="lt-cahaya"></i><i class="lt-inti"></i></span><span class="alur-teks"><b>Untuk Palestina <i class="orn-leaf" aria-hidden="true"></i></b></span></li>
-    </ol>
-    </div>
+    <!-- Dua lembar setoran (revisi pemilik, Des 2026): Palestina (melalui AWG) & pengembangan LCDU. Rekening dari
+         site-config.js (rekening / rekeningLcdu). Alur empat lentera dihapus ("sederhanakan, tidak perlu menjelaskan"). -->
     <div class="donate-grid">
       <div class="setoran" id="setoran">
         <div class="setoran-kepala"><b>Lembar setoran</b><span>Donasi untuk Palestina</span></div>
+        <p class="setoran-tujuan">Disalurkan melalui Aqsa Working Group (AWG) untuk membantu rakyat Palestina. LCDU tidak mengambil sedikit pun dari donasi ini.</p>
         <dl>
           <div><dt>Bank</dt><dd data-cfg-text="rekening.bank">Bank Muamalat</dd></div>
-          <div><dt>Nomor rekening</dt><dd class="acct-num" id="acct" data-cfg-text="rekening.nomor">10.10.11.83.94</dd></div>
+          <div><dt>Nomor rekening</dt><dd class="acct-num" id="acct-no" data-cfg-text="rekening.nomor">10.10.11.83.94</dd></div>
           <div><dt>Atas nama</dt><dd data-cfg-text="rekening.atasNama">Yayasan Taqwa Cerdas Kreatif</dd></div>
         </dl>
         <div class="acct-row">
-          <button class="btn btn-ink" id="copy" type="button">Salin nomor rekening</button>
+          <button class="btn btn-ink salin" type="button" data-salin="acct-no" aria-describedby="acct-st">Salin nomor rekening</button>
           <a class="btn btn-ghost" href="https://wa.me/628196009333" data-wa="konfirmasi">Konfirmasi transfer</a>
-          <p class="copied" id="copied" role="status" aria-live="polite"></p>
+          <p class="copied" id="acct-st" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="setoran" id="setoran-lcdu">
+        <div class="setoran-kepala"><b>Lembar setoran</b><span>Pengembangan LCDU</span></div>
+        <p class="setoran-tujuan">Mendukung operasional dan pengembangan LCDU, agar program beasiswa ini terus berjalan dengan baik.</p>
+        <dl>
+          <div><dt>Bank</dt><dd data-cfg-text="rekeningLcdu.bank">Bank Muamalat</dd></div>
+          <div><dt>Nomor rekening</dt><dd class="acct-num" id="acct-lcdu-no" data-cfg-text="rekeningLcdu.nomor">11.10.00.71.71</dd></div>
+          <div><dt>Atas nama</dt><dd data-cfg-text="rekeningLcdu.atasNama">Yayasan Taqwa Cerdas Kreatif</dd></div>
+        </dl>
+        <div class="acct-row">
+          <button class="btn btn-ink salin" type="button" data-salin="acct-lcdu-no" aria-describedby="acct-lcdu-st">Salin nomor rekening</button>
+          <a class="btn btn-ghost" href="https://wa.me/628196009333" data-wa="konfirmasiLcdu">Konfirmasi transfer</a>
+          <p class="copied" id="acct-lcdu-st" role="status" aria-live="polite"></p>
         </div>
       </div>
       <p class="donate-tunda" id="donate-tunda" hidden>Donasi akan segera dibuka. <a href="https://wa.me/628196009333" data-wa="umum">Hubungi Admin</a></p>
-    </div>
     </div>
   </div>
 </section>
@@ -2127,10 +2097,9 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
   <div class="wrap foot">
     <div class="foot-grid">
       <div class="foot-id">
-        <img src="assets/brand/web/lcdu-lockup-white-240.png" width="120" height="40" alt="LCDU" loading="lazy" decoding="async">
+        <img src="assets/brand/web/lcdu-lockup-white-120h.png" srcset="assets/brand/web/lcdu-lockup-white-240h.png 2x" width="165" height="64" alt="LCDU, For a Better Ummah" loading="lazy" decoding="async">
         <p class="foot-nama" lang="en" data-cfg-text="lcdu.namaLengkap">Language Course for Da'wah dan Ummah</p>
         <p class="foot-desk">Kelas Bahasa Arab dan Inggris online dengan beasiswa dari Yayasan Taqwa Cerdas Kreatif.</p>
-        <p class="foot-tagline" lang="en">For a Better Ummah</p>
       </div>
       <div>
         <h3>Jelajahi</h3>
@@ -2561,35 +2530,34 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
         langit.classList.toggle('hidup', en[0].isIntersecting);   // gerak tipis hanya saat terlihat
       }, {threshold:[0, .5]}).observe(langit);
   })();
-
-  /* ---------- FAQ: SATU array (id, topik, tanya, jawab). Jawaban hanya dari fakta yang sudah ada di halaman/README/
-     site-config.js — JANGAN menambah fakta. JSON-LD FAQPage dibentuk dari array & teks yang sama. ---------- */
+  /* ---------- FAQ: SATU array (id, topik, tanya, jawab). JANGAN menambah fakta di luar dokumen resmi LCDU.
+     JSON-LD FAQPage dibentuk dari array & teks yang sama. ---------- */
   (function(){
     var tabEl = $('#faq-tab'), kartuEl = $('#faq-kartu'), laci = $('#faq-laci'); if (!tabEl) return;
-    var buka_ = ['en', 'ar'].filter(function(b){ return !!cfg('placement.' + b + '.open'); });
-    var statusTes = !buka_.length ? T('Saat ini Placement Test Inggris dan Arab sedang tutup sementara; tanyakan ke Admin kapan dibuka lagi.')
-      : buka_.length === 2 ? T('Saat ini tes Inggris dan Arab sudah dibuka.') : (buka_[0] === 'en' ? T('Saat ini tes Inggris sudah dibuka; tes Arab tutup sementara.') : T('Saat ini tes Arab sudah dibuka; tes Inggris tutup sementara.'));
-    var yUrl = cfg('yayasan.url') || 'https://alfacentauri.sch.id/yayasan/', yNama = cfg('yayasan.nama') || 'Yayasan Taqwa Cerdas Kreatif';
-    var awg = cfg('donasi.mitra') || 'Aqsa Working Group (AWG)';
+    /* Revisi pemilik (Des 2026, slide 10–11): maks. 10 pertanyaan, HANYA dari dokumen resmi "Q And A LCDU OPEN REGISTRATION"
+       dan yang BELUM dibahas di section lain (biaya, syarat, cara daftar, Placement Test, jadwal, kelas, donasi sudah ada di
+       atas). Dokumen lengkap (dirapikan) = assets/dokumen/LCDU-Tanya-Jawab.pdf (dari tools/buat-faq-pdf.py). */
     var FAQ = [
-      { id: 'biaya', topik: 'biaya', tanya: T('Berapa biayanya?'),
-        jawab: T('Nilai program LCDU Rp1.800.000 per term (semester). Beasiswa Yayasan menanggung Rp1.700.000, jadi kamu membayar Rp100.000 per term.') },
-      { id: 'syarat', topik: 'daftar', tanya: T('Siapa yang boleh ikut?'),
-        jawab: T('Syarat penerima beasiswa: usia 16+, bisa membaca Al-Qur\'an, punya laptop atau HP, mengikuti Placement Test, dan siap konsisten sampai term selesai.') },
-      { id: 'daftar', topik: 'daftar', tanya: T('Bagaimana cara daftar?'),
-        jawab: T('Dalam enam langkah: kerjakan Placement Test, kirim screenshot hasilnya ke Admin LCDU (Mr. Syahril), tunggu admin memberi tahu kelas yang tersedia, isi formulir registrasi dan bayar kontribusi term pertama, masuk grup WhatsApp kelas dan aktifkan akun Canvas LMS, lalu mulai belajar. Rinciannya ada di <a href="#bergabung">Cara bergabung</a>.') },
-      { id: 'tes', topik: 'tes', tanya: T('Apa itu Placement Test?'),
-        jawab: T('Tes singkat untuk menentukan kelas yang pas untukmu: 20 soal listening, 20 soal reading, dan 30 soal grammar, maksimal 60 menit, dikerjakan sekali duduk. Audio diputar maksimal 2 kali, jadi siapkan speaker atau headset.') + ' ' + statusTes },
-      { id: 'belajar', topik: 'belajar', tanya: T('Belajarnya bagaimana?'),
-        jawab: T('Online. Tatap muka lewat Zoom; materi, tugas, dan link Zoom tersimpan di Canvas LMS.') },
-      { id: 'jadwal', topik: 'belajar', tanya: T('Kapan jadwal kelasnya?'),
-        jawab: T('Kelas Inggris: Senin dan Rabu, 16.00–17.30 WIB. Kelas Arab: Selasa dan Kamis, 16.00–17.30 WIB. Kelas weekend untuk keduanya: Sabtu, 13.00–16.00 WIB.') },
-      { id: 'kelas', topik: 'belajar', tanya: T('Kelas apa saja yang ada?'),
-        jawab: T('Dua kelas: Bahasa Inggris dan Bahasa Arab, bersama guru profesional sesuai level kamu. Lihat <a href="#kelas">Pilih kelas</a>.') },
-      { id: 'donasi', topik: 'donasi', tanya: T('Apakah donasi wajib?'),
-        jawab: T('Tidak. Donasi bersifat sukarela dan terpisah dari biaya kelas. Donasi untuk Palestina disalurkan melalui {0}.', [awg]) },
-      { id: 'pengelola', topik: 'daftar', tanya: T('Siapa pemberi beasiswanya?'),
-        jawab: T('{0}, pengelola LCDU. Beasiswa ini amanah: kami berharap kamu mengerjakan Placement Test dengan jujur dan bersungguh-sungguh sampai term selesai.', ['<a class="tautan-yayasan" href="' + yUrl + '" target="_blank" rel="noopener">' + yNama + '<span class="sr-only"> ' + T('(buka di tab baru)') + '</span></a>']) }
+      { id: 'jadwaltes', topik: 'tes', tanya: T('Kapan Placement Test diadakan?'),
+        jawab: T('Jadwal Placement Test diumumkan oleh Admin LCDU di grup WhatsApp registrasi.') },
+      { id: 'susulan', topik: 'tes', tanya: T('Bagaimana kalau aku tidak bisa ikut jadwal Placement Test?'),
+        jawab: T('Ada jadwal susulan. Admin LCDU akan mengumumkannya kemudian.') },
+      { id: 'bayar', topik: 'biaya', tanya: T('Kapan kontribusi term pertama dibayar?'),
+        jawab: T('Setelah hasil Placement Test keluar, bersamaan dengan registrasi.') },
+      { id: 'biayalain', topik: 'biaya', tanya: T('Apakah ada biaya lain?'),
+        jawab: T('Tidak ada iuran wajib selain kontribusi per term. Kami menerima donasi (tidak diwajibkan) sesuai dengan kesediaan dan kesanggupan.') },
+      { id: 'dua', topik: 'belajar', tanya: T('Bolehkah ikut kelas Inggris dan Arab sekaligus?'),
+        jawab: T('Boleh, selama jadwalnya tidak bentrok dan kamu bisa berkomitmen mengikuti keduanya. Kamu perlu mengikuti dua Placement Test: Bahasa Inggris dan Bahasa Arab.') },
+      { id: 'lama', topik: 'belajar', tanya: T('Berapa lama belajar di LCDU?'),
+        jawab: T('LCDU adalah kelas reguler, jadi kamu bisa terus belajar sampai mahir. Setiap 3 bulan (satu term) ada kenaikan sublevel, laporan hasil belajar, dan registrasi untuk term berikutnya.') },
+      { id: 'laporan', topik: 'belajar', tanya: T('Bagaimana perkembangan belajarku dilaporkan?'),
+        jawab: T('Kamu menerima laporan hasil belajar secara berkala, setiap akhir term.') },
+      { id: 'sertifikat', topik: 'belajar', tanya: T('Apakah ada sertifikat?'),
+        jawab: T('Ada, untuk sublevel terakhir dengan nilai minimal 70.') },
+      { id: 'buku', topik: 'belajar', tanya: T('Buku apa yang dipakai?'),
+        jawab: T('Bahasa Inggris: Speakout Third Edition (Pearson). Bahasa Arab: Al-\'Arabiyyah Bayna Yadayk.') },
+      { id: 'metode', topik: 'belajar', tanya: T('Seperti apa cara belajarnya?'),
+        jawab: T('Kami memakai pendekatan komunikatif (communicative language teaching) yang berpusat pada siswa (student-centered learning).') }
     ];
     /* warna kartu bergilir (tint palet LCDU; tinta #10163A ≥ 12:1 di semua) — kunyit TIDAK dipakai (khusus tombol aksi) */
     var WARNA = ['krem', 'biru', 'hijau', 'merah', 'kertas'];
@@ -2842,6 +2810,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
     ['Syahril Hermansyah','Kepala Admin, Guru','mgmt en',['TKT Module 1']],
     ['Agus Saefullah','Bendahara','mgmt',[]],
     ['Catur Nugraha R.','Staf IT, Guru','mgmt en',['TKT','CELTA']],
+    ['Muhammad Afdholul Ihsan','Admin Media Sosial','mgmt',[]],
     ['Rahmat Ependi','Guru Bahasa Arab','ar',[]],
     ['Arie','Guru Bahasa Arab','ar',[]],
     ['Russel Lavin','Guru Bahasa Inggris','en',['Native speaker','TKT','CELTA']],
@@ -2860,7 +2829,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
     /* ?contoh-foto = pratinjau tata letak dengan foto stok di assets/team-contoh/ (HANYA lewat parameter ini; situs publik
        tidak pernah menampilkan wajah stok sebagai guru LCDU) */
     var folderTim = /[?&]contoh-foto\b/.test(location.search) ? 'team-contoh' : 'team';
-    var NAMA_K = { mgmt: 'Pengelola', en: 'Guru Bahasa Inggris', ar: 'Guru Bahasa Arab' }, fotoTim = {};
+    var NAMA_K = { mgmt: 'Komite LCDU', en: 'Guru Bahasa Inggris', ar: 'Guru Bahasa Arab' }, fotoTim = {};
     var potretTim = function(m, besar){
       var slug = slugDari(m[0]), f = fotoTim[slug];
       if (f && f.widths && f.widths.length) return fotoAsli(folderTim, slug, m[0], besar ? f.widths[f.widths.length - 1] : f.widths[0]);
@@ -2930,21 +2899,18 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
   }
 
   /* ---------- Donasi: siap tayang, logo AWG (hanya dari config), alur menyala sekali, salin rekening ---------- */
-  if (cfg('donasi.siapTayang') === false){ $('#setoran').hidden = true; $('#donate-tunda').hidden = false; }
+  if (cfg('donasi.siapTayang') === false){ $$('.donate-grid .setoran').forEach(function(x){ x.hidden = true; }); $('#donate-tunda').hidden = false; }
   var logoAwg = cfg('donasi.logo');
   if (logoAwg){ var la = $('#awg-logo'); la.src = logoAwg; la.alt = 'Logo ' + (cfg('donasi.mitra') || 'AWG'); la.hidden = false; }
-  var alur = $('#alur');
-  if (alur){
-    var nyalakanAlur = function(){ alur.classList.add('nyala'); $$('.lentera-tanda', alur).forEach(function(t){ t.classList.add('nyala'); }); };
-    if ('IntersectionObserver' in window && !reduce) new IntersectionObserver(function(en, ob){ if (en[0].isIntersecting){ nyalakanAlur(); ob.disconnect(); } }, {threshold:.6}).observe(alur);
-    else nyalakanAlur();
-  }
-  var copyBtn = $('#copy'), copied = $('#copied'), acct = $('#acct'), copiedT;
-  copyBtn.addEventListener('click', function(){
-    var digits = acct.textContent.replace(/\D/g,'');   // tanpa titik pemisah (format perlu diverifikasi pemilik, lihat README)
-    function tampil(t){ copied.textContent = t; clearTimeout(copiedT); copiedT = setTimeout(function(){ copied.textContent = ''; }, 4000); }
-    function fallback(){ var sel = window.getSelection(), rg = document.createRange(); rg.selectNodeContents(acct); sel.removeAllRanges(); sel.addRange(rg); tampil(T('Nomor sudah dipilih. Salin dengan Ctrl+C (Cmd+C di Mac) atau tekan lama lalu Salin.')); }
-    try { if (!navigator.clipboard) throw 0; navigator.clipboard.writeText(digits).then(function(){ tampil(T('Nomor tersalin: {0}', [digits])); }, fallback); } catch(err){ fallback(); }
+  /* salin nomor rekening (tiap lembar setoran punya tombol & status sendiri) */
+  $$('.salin[data-salin]').forEach(function(btn){
+    var acct = $('#' + btn.dataset.salin), copied = $('#' + btn.getAttribute('aria-describedby')), copiedT;
+    btn.addEventListener('click', function(){
+      var digits = acct.textContent.replace(/\D/g,'');   // tanpa titik pemisah
+      function tampil(t){ copied.textContent = t; clearTimeout(copiedT); copiedT = setTimeout(function(){ copied.textContent = ''; }, 4000); }
+      function fallback(){ var sel = window.getSelection(), rg = document.createRange(); rg.selectNodeContents(acct); sel.removeAllRanges(); sel.addRange(rg); tampil(T('Nomor sudah dipilih. Salin dengan Ctrl+C (Cmd+C di Mac) atau tekan lama lalu Salin.')); }
+      try { if (!navigator.clipboard) throw 0; navigator.clipboard.writeText(digits).then(function(){ tampil(T('Nomor tersalin: {0}', [digits])); }, fallback); } catch(err){ fallback(); }
+    });
   });
 
 })();

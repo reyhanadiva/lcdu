@@ -1,7 +1,7 @@
 # LCDU landing page — konteks untuk Claude Code
 
 ## Proyek
-Landing page marketing LCDU (**Language Course for Da'wah dan Ummah**): kelas Bahasa Arab & Inggris online (usia 16+),
+Landing page marketing LCDU (**Language Course for Da'wah dan Ummah**): kelas Bahasa Arab & Inggris online (usia 15+, sejak 2 Des 2026),
 untuk dakwah dan umat, **dengan beasiswa** (bukan "nirlaba/gratis", sejak 19 Nov 2026) dari
 Yayasan Taqwa Cerdas Kreatif (Alfa Centauri Schools, Bandung). Tujuan halaman: pendaftaran siswa dan donasi.
 Pemilik: Bapak Reyhan (non-developer, berpikir sebagai desainer). Kode akhirnya diserahkan ke tim IT sekolah.
@@ -311,14 +311,14 @@ Saat mengembangkan, pakai server tanpa cache (browser menyimpan modul ES lama); 
   dicitrakan gratis/nirlaba (mengundang peserta "asal-asalan"), melainkan **beasiswa** dari Yayasan: Yayasan sangat
   murah hati, penerima memikul amanah (niat & etos tinggi), dan bangga karena belajarnya = kontribusi untuk umat, cinta
   ilmu, cinta Palestina. Fakta: **nilai program Rp1.800.000 per term** (jangan sebut "HPP"), **beasiswa Yayasan
-  Rp1.700.000**, **siswa membayar Rp100.000 per term (semester)**. Tampilan harga = **coret + nilai beasiswa** (pilihan
+  Rp1.700.000**, **siswa membayar Rp100.000 per term (1 term = 3 bulan, sejak 2 Des 2026)**. Tampilan harga = **coret + nilai beasiswa** (pilihan
   pemilik): struk "Rincian beasiswa" — Nilai program per term ~~Rp1.800.000~~ · Beasiswa Yayasan −Rp1.700.000 (hijau
-  kulit) · Donasi untuk Palestina sebebasnya (tidak wajib) · "Kamu membayar per term (semester) Rp100.000" · penutup
+  kulit) · ~~Donasi untuk Palestina~~ (dihapus 2 Des: "tidak distract") · "Kamu membayar per term (3 bulan) Rp100.000" · penutup
   "Sisanya, bayar dengan kesungguhan.". Pernyataan besar Biaya (revisi, pemilik "kurang sreg" dgn angka di judul — angka
   sudah di struk): "Setiap pelajar menerima beasiswa." (garis kunyit di "beasiswa", 2,8–5,2rem) + satu kalimat "Sebagian
   besar nilai program ditanggung Yayasan Taqwa Cerdas Kreatif." Pengantar baris 3:
   "Dengan beasiswa." Navbar & footer "Biaya" → "Beasiswa" (id tetap `biaya`). **Dilarang**: "nirlaba", "gratis", "Rp0",
-  "tanpa biaya bulanan". Syarat tertulis hanya yang benar berlaku: usia 16+, membaca Al-Qur'an, laptop/HP, **mengikuti
+  "tanpa biaya bulanan". Syarat tertulis hanya yang benar berlaku: usia 15+ (Q&A resmi), membaca Al-Qur'an, laptop/HP, **mengikuti
   Placement Test**, **konsisten sampai term selesai**. Kehadiran minimum ada tetapi TIDAK ditegakkan → jangan ditulis
   sebagai aturan. Section baru **Amanah beasiswa** `#amanah` (setelah Biaya, awal fase sore): "Beasiswa ini amanah." +
   satu kalimat pengantar + "Ketentuan beasiswa" = TIGA ketentuan faktual bernomor Arab (judul Fraunces + satu kalimat),
@@ -435,7 +435,7 @@ Pemilik meminta audit seluruh halaman + perbaikan langsung. Selain Testimoni din
 - Glyph raksasa Pilih kelas (`.side-glyph`) = `::before{content:attr(data-g)}` (dekor, bukan node teks).
 - Area sentuh ≥ 44px (titik geser 40×44, topik FAQ, tautan langkah 1, tautan AWG, tautan legal) lewat padding + margin
   negatif (tata letak tidak berubah). Teks terkecil 12px (label hari jadwal, "menit, maks.", "Foto ilustrasi").
-- Logo nav/hero/footer: `lcdu-lockup-*-240.png` (cukup untuk 90–120px CSS di layar 2x; 360px tetap ada).
+- ~~Logo nav/hero/footer: `lcdu-lockup-*-240.png`~~ → lihat sesi "revisi slide" (2 Des 2026): lockup lama TERPOTONG, dihapus.
 - Diukur (server lokal + gzip, Lighthouse 12): HP Performance 80 → 80–84 (bervariasi antar-run), Accessibility 96 → 100, Best Practices 100,
   SEO 100; desktop 99/100/100/100. Sisa beban HP: inisialisasi hero Foto (`lentera-hd.js` ±250 ms, pengolahan kanvas fajar
   & bintang) dan skrip utama ±300 ms — tidak diubah (mengubah tampilan hero).
@@ -589,3 +589,36 @@ Pemilik meminta audit seluruh halaman + perbaikan langsung. Selain Testimoni din
 Foto asli (tim, kelas, testimoni), logo mitra, link formulir registrasi/Instagram/alamat, ejaan 5 nama guru,
 nama yayasan di rekening. Perlu verifikasi pemilik: nomor WhatsApp admin 0819-6009-333 (dari lcdu.org), dan apakah
 rekening Bank Muamalat di section Donasi memang untuk donasi Palestina (AWG).
+
+## Sesi "revisi slide" (2 Des 2026; masukan tim LCDU "Revisi untuk web.pptx" + "Q And A LCDU OPEN REGISTRATION.docx")
+Pemilik memilih per slide (slide 2 "gabung Pengantar + Kenapa" DITOLAK). Keputusan fakta (pemilik): **usia minimal 15**,
+**1 term = 3 bulan**, jadwal dari Q&A, PDF FAQ dirapikan sesuai citra beasiswa.
+- **Logo** (slide 1): lockup lama (`lcdu-lockup-*-240/360/720.png`) ternyata TERPOTONG (ekor "d" & "FOR A BETTER UMMAH"
+  hilang) → dihapus. Turunan baru dari `assets/brand/lcdu-logo-wide.png` (utuh, padding 2%): `lcdu-lockup-{color,white}-{80,
+  120,240}h.png` (rasio 2,575) dan **tanda "d" saja** `lcdu-mark-{color,white}-{64,96,128}h.png`. **Navbar = tanda saja**
+  (36px, hero 42px; area sentuh ≥ 44px). Footer = lockup utuh 165px (tagline sudah di logo → `.foot-tagline` dihapus).
+- **Kenapa** (slide 3): urutan & teks baru: Atmosfer Islami (foto Qur'an + القُرْآن) · Kurikulum berstandar internasional ·
+  Kelas online terintegrasi · Guru tersertifikasi. Interaksi tetap (slide 2 ditolak).
+- **Pilih kelas** (slide 4): strip 7 hari → `dl.jadwal` teks: Inggris Weekday Senin & Rabu 16.00–17.30, Weekend Sabtu
+  12.30–15.15; Arab Weekday Selasa & Kamis 16.00–17.30 (Arab TIDAK punya kelas weekend menurut Q&A).
+- **Biaya** (slide 5): label "Berapa biayanya?" kini Fraunces 600 1,7–2,6rem; baris donasi di struk dihapus.
+- **Amanah** (slide 6): judul "Beasiswa ini adalah *amanah* yang kami titipkan untukmu." (grid 6:6); pengantar dari slide,
+  kata "semampunya" DIHAPUS (kontribusi Rp100.000 wajib, jangan terbaca sukarela); label "Ketentuan beasiswa" dihapus
+  (jadi `aria-label` pada `ol`).
+- **Tim** (slide 7–9): kelompok "Pengelola" → **"Komite LCDU"**; tambah **Muhammad Afdholul Ihsan — Admin Media Sosial**
+  (mgmt). Foto asli: OneDrive admin_lcdu_org `Picture/LCDU Teachers Nov 2026/JPG` (130 foto tanpa nama, sesi A–S) — menunggu
+  pemetaan nama dari pemilik.
+- **FAQ** (slide 10–11): 10 pertanyaan dari Q&A yang BELUM dibahas section lain (jadwal & susulan tes, kapan bayar, biaya
+  lain + kalimat donasi wajib dari slide, dua program, lama belajar, laporan, sertifikat, buku, metode). Id tab tanpa tanda
+  hubung (regex `#faq-[a-z]+`). PDF unduhan `assets/dokumen/LCDU-Tanya-Jawab.pdf` (13 tanya jawab) dari
+  `tools/faq-pdf/tanya-jawab.html` → `python3 tools/buat-faq-pdf.py`. Kata "Non Profit"/"Biaya Registrasi 100K" diganti
+  bahasa beasiswa/kontribusi.
+- **Donasi** (slide 12–13): judul "Ikut berdonasi"; panel AWG tetap; **alur empat lentera dihapus**; dua lembar setoran
+  sejajar (subgrid ≥ 900px): Palestina (`rekening`, "LCDU tidak mengambil sedikit pun dari donasi ini") & **Pengembangan
+  LCDU** (`rekeningLcdu` 11.10.00.71.71; kalimat web lama "Kami menyadari bahwa operasional kami tentu membutuhkan penguatan
+  dari segi materi…" DITULIS ULANG: "Mendukung operasional dan pengembangan LCDU, agar program beasiswa ini terus berjalan
+  dengan baik."). Tombol salin per lembar (`.salin[data-salin]`), WA `konfirmasi` / `konfirmasiLcdu`. Ini mengubah keputusan
+  lama "tidak ada Donasi LCDU terpisah" (disetujui pemilik).
+- **Perlu verifikasi**: nama pemilik rekening — web lama "Yayasan **Cerdas Taqwa** Kreatif" vs nama resmi "Yayasan Taqwa
+  Cerdas Kreatif" (situs memakai yang resmi).
+

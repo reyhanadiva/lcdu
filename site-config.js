@@ -30,7 +30,8 @@ window.LCDU_CONFIG = {
     pesan: {
       umum: "Assalamu'alaikum, saya ingin bertanya tentang kelas LCDU.",
       placement: "Assalamu'alaikum, saya ingin bertanya kapan Placement Test LCDU dibuka.",
-      konfirmasi: "Assalamu'alaikum, saya ingin konfirmasi transfer donasi untuk Palestina."
+      konfirmasi: "Assalamu'alaikum, saya ingin konfirmasi transfer donasi untuk Palestina.",
+      konfirmasiLcdu: "Assalamu'alaikum, saya ingin konfirmasi transfer donasi untuk pengembangan LCDU."
     }
   },
 
@@ -99,6 +100,13 @@ window.LCDU_CONFIG = {
   rekening: {
     bank: 'Bank Muamalat',
     nomor: '10.10.11.83.94',
+    atasNama: 'Yayasan Taqwa Cerdas Kreatif'
+  },
+  /* Rekening donasi pengembangan LCDU (dari web lama via slide revisi, Des 2026). PERLU DIVERIFIKASI: nama pemilik
+     rekening — web lama menulis "Yayasan Cerdas Taqwa Kreatif"; samakan PERSIS dengan buku rekening. */
+  rekeningLcdu: {
+    bank: 'Bank Muamalat',
+    nomor: '11.10.00.71.71',
     atasNama: 'Yayasan Taqwa Cerdas Kreatif'
   }
 };
