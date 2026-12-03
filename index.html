@@ -10,7 +10,7 @@
 <!-- Hero foto: foto malam dimuat lebih awal sesuai orientasi layar (ukuran dipilih browser; rumusnya sama dengan pickWidth di hero/lentera-hd.js) -->
 <link rel="preload" as="image" type="image/avif" href="assets/hero/build/night-tall-750.avif" imagesrcset="assets/hero/build/night-tall-750.avif 750w, assets/hero/build/night-tall-1024.avif 1024w" imagesizes="(min-aspect-ratio: 2/3) 100vw, 66.67vh" media="(orientation: portrait)" fetchpriority="high">
 <link rel="preload" as="image" type="image/avif" href="assets/hero/build/night-wide-v2-1280.avif" imagesrcset="assets/hero/build/night-wide-v2-1280.avif 1280w, assets/hero/build/night-wide-v2-1536.avif 1536w" imagesizes="(min-aspect-ratio: 3/2) 100vw, 150vh" media="(orientation: landscape)" fetchpriority="high">
-<meta name="description" content="Kelas Bahasa Arab &amp; Inggris online dari LCDU (Language Course for Da'wah dan Ummah), untuk dakwah dan umat, dengan beasiswa Yayasan Taqwa Cerdas Kreatif: nilai program Rp1.800.000, kamu membayar Rp100.000 per term (3 bulan).">
+<meta name="description" content="Kelas Bahasa Arab &amp; Inggris online dari LCDU (Language Course for Da'wah dan Ummah), untuk dakwah dan umat, dengan beasiswa Yayasan Taqwa Cerdas Kreatif: nilai program Rp1.800.000, Anda membayar Rp100.000 per term (3 bulan).">
 <!-- Font di-host sendiri (woff2 variabel, subset Latin/Arab). Preload: judul hero + teks badan. -->
 <script>document.documentElement.classList.add('js');
 /* bahasa (i18n/i18n.js): pasang lang lebih awal & sembunyikan body sebentar supaya teks Indonesia tidak berkedip */
@@ -1221,7 +1221,7 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 .faq-alat .faq-info{min-height:0;margin-top:6px}.faq-alat .faq-info:empty{margin-top:0}
 @media (min-width:700px){.faq-alat .faq-info{position:absolute;left:0;top:100%}}
 .faq-bantu{display:grid;gap:10px;font-size:var(--step--1);color:var(--ink-soft)}
-.faq-unduh{display:inline-flex!important;align-items:center;gap:6px}.faq-unduh svg{flex:none;width:18px;height:18px}
+
 .faq-bantu a{display:inline-block;padding:10px 0;margin:-10px 0;color:var(--ink);font-weight:700;text-decoration-thickness:1.5px;text-underline-offset:.2em}
 /* ≥ 700px: judul, lalu SATU baris alat di bawahnya: kotak cari (kiri, rata dengan judul) + bantuan di sampingnya.
    (Sesi "laci hidup" sempat menaruh cari di kanan atas, melayang di atas judul → aneh menurut pemilik.) */
@@ -1307,10 +1307,16 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
   background:url(assets/ornaments/kain-jaring-tipis-putih.svg) 0 0/20px 20px repeat,linear-gradient(#24804A,var(--hijau) 40%,var(--hijau-gelap));
   box-shadow:inset 0 2px 0 rgb(255 255 255 / .22),inset 0 -2px 0 rgb(0 0 0 / .2)}
 .laci-pita{position:absolute;left:0;right:0;top:0;--pita:12px;color:#fff;opacity:.6}
-.laci-plat{display:grid;gap:0;padding:5px 16px;background:#FFFDF8;border:2px solid var(--kuningan);border-radius:3px;text-align:center;line-height:1.25;
-  box-shadow:0 2px 0 rgb(0 0 0 / .25)}
-.laci-plat b{font-size:.8rem;letter-spacing:.06em;color:#10163A}
-.laci-plat small{font-size:.75rem;letter-spacing:.08em;color:#3E4256}
+/* plat = tombol unduh PDF tanya jawab (dulu label "Yang sering ditanyakan · LCDU · n kartu") */
+.laci-plat{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 18px 6px 14px;background:#FFFDF8;border:2px solid var(--kuningan);border-radius:3px;
+  line-height:1.25;color:#10163A;text-decoration:none;box-shadow:0 2px 0 rgb(0 0 0 / .25);transition:transform .2s var(--ease-muncul),box-shadow .2s}
+.laci-plat svg{flex:none;width:20px;height:20px;color:var(--semangka-tua)}
+.laci-plat span{display:grid;text-align:left}
+.laci-plat b{font-size:.85rem;letter-spacing:.02em}
+.laci-plat small{font-size:.75rem;letter-spacing:.04em;color:#3E4256}
+@media (hover:hover){.laci-plat:hover{transform:translateY(-2px);box-shadow:0 4px 0 rgb(0 0 0 / .25)}.laci-plat:hover b{text-decoration:underline;text-underline-offset:3px}}
+.laci-plat:focus-visible{outline:3px solid var(--kunyit);outline-offset:3px}
+@media (prefers-reduced-motion: reduce){.laci-plat{transition:none}}
 .laci-tarik{width:96px;height:10px;border-radius:2px 2px 7px 7px;background:linear-gradient(#D2B158,var(--kuningan));box-shadow:0 2px 0 rgb(0 0 0 / .3)}
 /* lentera gantung (dekor, aria-hidden): tali dari atas meja, cahaya kunyit lembut; berayun & berpendar hanya saat terlihat */
 /* digantung di dalam .laci-kotak: tepat di atas ujung kanan laci, di samping kartu; tali memudar ke atas (tidak menabrak kotak cari) */
@@ -1728,7 +1734,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
      JADWAL PERLU VERIFIKASI (lihat README): Inggris Senin & Rabu, Arab Selasa & Kamis, 16.00–17.30 WIB;
      Weekend Sabtu 13.00–16.00 WIB. Hari ditandai kotak menyala (nama aksesibel di tiap hari kelas). Tanpa daftar level. -->
 <section data-lentera class="band classes" id="kelas" aria-labelledby="cls-h">
-  <div class="wrap"><h2 class="h2" id="cls-h" data-judul>Pilih kelasmu</h2></div>
+  <div class="wrap"><h2 class="h2" id="cls-h" data-judul>Pilih kelas</h2></div>
   <div class="geser geser--penuh kelas-geser" data-geser="(max-width: 699px)" data-geser-nama="Pilihan kelas: Inggris dan Arab">
   <div class="wrap"><div class="kelas-penanda" data-geser-penanda><button type="button" class="kp-en">Inggris</button><span aria-hidden="true">|</span><button type="button" class="kp-ar">Arab</button></div></div>
   <div class="split geser-jalur" id="split" data-state="imbang" data-geser-jalur>
@@ -1740,7 +1746,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
       <div class="side-isi">
         <div class="side-teks">
           <h3 class="side-judul">Bahasa Inggris</h3>
-          <p class="side-desc">Belajar bersama guru profesional sesuai level kamu. Porsi terbesar untuk berbicara (speaking), dengan grammar yang tetap dibahas tuntas.</p>
+          <p class="side-desc">Belajar bersama guru profesional sesuai level Anda. Porsi terbesar untuk berbicara (speaking), dengan grammar yang tetap dibahas tuntas.</p>
           <div class="side-info">
             <ul class="orn-list cls-fokus" aria-label="Fokus belajar kelas Inggris"><li>Speaking</li><li>Grammar</li><li>Listening</li><li>Writing</li></ul>
             <dl class="jadwal" aria-label="Jadwal kelas Inggris">
@@ -1761,7 +1767,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
       <div class="side-isi">
         <div class="side-teks">
           <h3 class="side-judul">Bahasa Arab</h3>
-          <p class="side-desc">Belajar bersama guru profesional sesuai level kamu. Banyak latihan percakapan (muhadatsah), dengan kaidah bahasa (nahwu) yang tetap dipelajari.</p>
+          <p class="side-desc">Belajar bersama guru profesional sesuai level Anda. Banyak latihan percakapan (muhadatsah), dengan kaidah bahasa (nahwu) yang tetap dipelajari.</p>
           <div class="side-info">
             <ul class="orn-list cls-fokus" aria-label="Fokus belajar kelas Arab"><li>Muhadatsah</li><li>Nahwu</li><li>Mufradat</li><li>Qira'ah</li></ul>
             <dl class="jadwal" aria-label="Jadwal kelas Arab">
@@ -1796,7 +1802,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
           <div class="receipt-head"><b>LCDU<span class="sr-only">,</span></b><span>Rincian beasiswa</span></div>
           <div class="rline rline-nilai"><span>Nilai program per term</span><span><s>Rp1.800.000</s></span></div>
           <div class="rline rline-beasiswa"><span>Beasiswa Yayasan</span><span>−Rp1.700.000</span></div>
-          <div class="rtotal"><span>Kamu membayar per term (3 bulan)</span><span>Rp100.000</span></div>
+          <div class="rtotal"><span>Anda membayar per term (3 bulan)</span><span>Rp100.000</span></div>
           <p class="receipt-foot"><i class="orn-band" aria-hidden="true"></i><span lang="ar">جَزَاكُمُ اللّٰهُ خَيْرًا</span>Sisanya, bayar dengan kesungguhan.</p>
         </div>
       </div>
@@ -1817,12 +1823,12 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
 <section data-lentera class="band amanah" id="amanah" aria-labelledby="amanah-h">
   <div class="wrap amanah-grid">
     <div class="amanah-kiri">
-      <h2 class="amanah-judul" id="amanah-h" data-judul>Beasiswa ini adalah <span class="amanah-kunci">amanah</span> yang kami titipkan untukmu.</h2>
+      <h2 class="amanah-judul" id="amanah-h" data-judul>Beasiswa ini adalah <span class="amanah-kunci">amanah</span> yang kami titipkan untuk Anda.</h2>
       <p class="amanah-lead">Beasiswa LCDU kami berikan kepada teman-teman yang siap belajar sepenuh hati selama satu term, dan mau ikut berkontribusi agar program LCDU terus berjalan dengan baik.</p>
     </div>
     <div class="amanah-kanan">
       <ol class="ketentuan" aria-label="Ketentuan beasiswa">
-        <li data-muncul style="--d:0ms"><span class="ketentuan-no" aria-hidden="true">١</span><div><h3>Mengerjakan Placement Test secara mandiri</h3><p>Dalam sekali duduk, tanpa penerjemah otomatis atau bantuan orang lain. Hasilnya menentukan kelasmu.</p></div></li>
+        <li data-muncul style="--d:0ms"><span class="ketentuan-no" aria-hidden="true">١</span><div><h3>Mengerjakan Placement Test secara mandiri</h3><p>Dalam sekali duduk, tanpa penerjemah otomatis atau bantuan orang lain. Hasilnya menentukan kelas Anda.</p></div></li>
         <li data-muncul style="--d:90ms"><span class="ketentuan-no" aria-hidden="true">٢</span><div><h3>Membayar kontribusi setiap term</h3><p>Pembayaran pertama dilakukan saat registrasi. Sisa nilai program ditanggung beasiswa Yayasan.</p></div></li>
         <li data-muncul style="--d:180ms"><span class="ketentuan-no" aria-hidden="true">٣</span><div><h3>Mengikuti kelas sampai term selesai</h3><p>Beasiswa berlaku untuk satu term penuh.</p></div></li>
       </ol>
@@ -1846,7 +1852,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
     <article class="pt-kartu" id="placement" aria-labelledby="pt-h">
       <div class="pt-isi">
         <h3 class="pt-judul" id="pt-h">Placement Test</h3>
-        <p class="pt-tujuan">Tes singkat untuk menentukan kelas yang pas untukmu.</p>
+        <p class="pt-tujuan">Tes singkat untuk menentukan kelas yang pas untuk Anda.</p>
         <ul class="pt-komposisi" aria-label="Komposisi soal, sama untuk tes Inggris dan Arab: 70 soal">
           <li class="pt-kel kel-1" tabindex="0"><span class="pt-titik" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i><i style="--n:15"></i><i style="--n:16"></i><i style="--n:17"></i><i style="--n:18"></i><i style="--n:19"></i></span><span class="pt-label"><b>Listening / Istima'</b> 20 soal</span></li>
           <li class="pt-kel kel-2" tabindex="0"><span class="pt-titik" aria-hidden="true"><i style="--n:20"></i><i style="--n:21"></i><i style="--n:22"></i><i style="--n:23"></i><i style="--n:24"></i><i style="--n:25"></i><i style="--n:26"></i><i style="--n:27"></i><i style="--n:28"></i><i style="--n:29"></i><i style="--n:30"></i><i style="--n:31"></i><i style="--n:32"></i><i style="--n:33"></i><i style="--n:34"></i><i style="--n:35"></i><i style="--n:36"></i><i style="--n:37"></i><i style="--n:38"></i><i style="--n:39"></i></span><span class="pt-label"><b>Reading / Qira'ah</b> 20 soal</span></li>
@@ -1854,7 +1860,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
         </ul>
         <p class="pt-catatan">Dikerjakan sekali duduk: jawaban tidak tersimpan bila halaman ditinggalkan sebelum selesai.
           Audio diputar maksimal 2 kali, jadi siapkan speaker atau headset. Tanpa auto translate, tanpa bertanya
-          kepada orang lain, tanpa membuka tab lain. Soal yang tidak kamu pahami, kosongkan saja.</p>
+          kepada orang lain, tanpa membuka tab lain. Soal yang tidak Anda pahami, kosongkan saja.</p>
         <!-- aksi per bahasa (JS dari site-config.js): kedua tes tutup → satu kalimat + "Tanya Admin"; ada yang buka → tombol
              "Mulai tes <bahasa>" per tes yang buka, tes yang tutup = keterangan "tutup sementara". HTML = keadaan tutup (cadangan). -->
         <div class="pt-aksi" data-buka="">
@@ -1887,11 +1893,11 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
     <div class="jalur" id="jalur">
       <svg class="jalur-tali" viewBox="0 0 1200 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="tali-dasar" d="M0 10 C40 10 60 38 100 38 C140 38 160 10 200 10 C240 10 260 38 300 38 C340 38 360 10 400 10 C440 10 460 38 500 38 C540 38 560 10 600 10 C640 10 660 38 700 38 C740 38 760 10 800 10 C840 10 860 38 900 38 C940 38 960 10 1000 10 C1040 10 1060 38 1100 38 C1140 38 1160 10 1200 10"/><path class="tali-rajut" d="M0 10 C40 10 60 38 100 38 C140 38 160 10 200 10 C240 10 260 38 300 38 C340 38 360 10 400 10 C440 10 460 38 500 38 C540 38 560 10 600 10 C640 10 660 38 700 38 C740 38 760 10 800 10 C840 10 860 38 900 38 C940 38 960 10 1000 10 C1040 10 1060 38 1100 38 C1140 38 1160 10 1200 10"/></svg>
       <ol class="jalur-langkah" aria-labelledby="jalur-h">
-      <li class="langkah" style="--i:0"><span class="langkah-lentera" aria-hidden="true"></span><span class="langkah-no" aria-hidden="true">1</span><h4><a href="#placement">Kerjakan Placement Test</a></h4><p>Untuk mengetahui level yang pas buat kamu.</p></li>
+      <li class="langkah" style="--i:0"><span class="langkah-lentera" aria-hidden="true"></span><span class="langkah-no" aria-hidden="true">1</span><h4><a href="#placement">Kerjakan Placement Test</a></h4><p>Untuk mengetahui level yang pas untuk Anda.</p></li>
       <li class="langkah" style="--i:1"><span class="langkah-lentera" aria-hidden="true"></span><span class="langkah-no" aria-hidden="true">2</span><h4>Kirim hasilnya</h4><p>Screenshot hasil tes, lalu kirim ke Admin LCDU (Mr. Syahril).</p></li>
-      <li class="langkah" style="--i:2"><span class="langkah-lentera" aria-hidden="true"></span><span class="langkah-no" aria-hidden="true">3</span><h4>Dapatkan kelas</h4><p>Admin memberi tahu kelas yang tersedia untuk kamu.</p></li>
+      <li class="langkah" style="--i:2"><span class="langkah-lentera" aria-hidden="true"></span><span class="langkah-no" aria-hidden="true">3</span><h4>Dapatkan kelas</h4><p>Admin memberi tahu kelas yang tersedia untuk Anda.</p></li>
       <li class="langkah" style="--i:3"><span class="langkah-lentera" aria-hidden="true"></span><span class="langkah-no" aria-hidden="true">4</span><h4>Registrasi</h4><p>Isi formulir registrasi dan bayar kontribusi term pertama.</p></li>
-      <li class="langkah" style="--i:4"><span class="langkah-lentera" aria-hidden="true"></span><span class="langkah-no" aria-hidden="true">5</span><h4>Masuk grup dan Canvas</h4><p>Kamu masuk grup WhatsApp kelas dan mengaktifkan akun Canvas LMS.</p></li>
+      <li class="langkah" style="--i:4"><span class="langkah-lentera" aria-hidden="true"></span><span class="langkah-no" aria-hidden="true">5</span><h4>Masuk grup dan Canvas</h4><p>Anda masuk grup WhatsApp kelas dan mengaktifkan akun Canvas LMS.</p></li>
       <li class="langkah" style="--i:5"><span class="langkah-lentera" aria-hidden="true"></span><span class="langkah-no" aria-hidden="true">6</span><h4>Mulai belajar</h4><p>Materi dan link Zoom tersedia di Canvas. Sampai jumpa di kelas.</p></li>
       </ol>
     </div>
@@ -1905,7 +1911,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
      Diisi JS dari array CERITA (satu tempat). Kutipan asli situs lama; potret hanya foto asli yang disetujui. -->
 <section data-lentera class="band stories" id="testimoni" aria-labelledby="st-h">
   <div class="wrap">
-    <h2 class="h2" id="st-h" data-judul>Kata mereka yang sudah belajar</h2>
+    <h2 class="h2" id="st-h" data-judul>Cerita pelajar LCDU</h2>
     <!-- DATA TESTIMONI = kartu di bawah (satu tempat). Kutipan asli situs lama: JANGAN diubah/dikarang. Foto asli penulis
          (dengan izin tertulis; wali untuk < 18 th) → assets/stories/<slug>-*.webp/avif + manifest.json (tools/build-photos.mjs
          --potret); otomatis menggantikan foto ilustrasi. Foto ilustrasi = foto stok TANPA wajah (CREDITS.md). -->
@@ -1928,8 +1934,8 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
       <li class="cerita-kartu cerita-kamu geser-slide" data-geser-slide>
         <figure class="cerita-cetak"><span class="cerita-selotip" aria-hidden="true"></span>
           <div class="cerita-foto"><span class="cerita-gambar"><picture><source type="image/avif" srcset="assets/photos/keffiyeh-480.avif 480w, assets/photos/keffiyeh-960.avif 960w" sizes="(min-width: 900px) 30vw, 84vw"><img src="assets/photos/keffiyeh-960.webp" srcset="assets/photos/keffiyeh-480.webp 480w, assets/photos/keffiyeh-960.webp 960w" sizes="(min-width: 900px) 30vw, 84vw" width="960" height="1200" alt="" loading="lazy" decoding="async" style="--fp:50% 40%"></picture><span class="cerita-label">Foto ilustrasi</span></span>
-            <blockquote class="cerita-kutip"><p>Cerita berikutnya bisa datang dari kamu.</p></blockquote></div>
-          <figcaption><b>Ceritamu</b><span>halaman ini masih kosong</span></figcaption>
+            <blockquote class="cerita-kutip"><p>Cerita berikutnya bisa datang dari Anda.</p></blockquote></div>
+          <figcaption><b>Cerita Anda</b><span>halaman ini masih kosong</span></figcaption>
         </figure>
       </li>
     </ul>
@@ -1942,7 +1948,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
 <!-- ============ TIM: daftar nama ringkas (diisi JS dari array TEAM; data tidak diubah) ============ -->
 <section data-lentera class="band tim" id="tim" aria-labelledby="team-h">
   <div class="wrap tim-wrap">
-    <h2 class="h2" id="team-h" data-judul>Yang akan menemani kamu belajar</h2>
+    <h2 class="h2" id="team-h" data-judul>Guru dan Komite LCDU</h2>
     <!-- Diisi JS dari array TEAM (data & ejaan tidak diubah). Foto ASLI hanya dari assets/team/manifest.json. -->
     <!-- gaya "cineflow" (inspirasi pemilik): layar lebar = orang terpilih (foto ASLI bila ada; selain itu warna kelompok +
          monogram), pita wajah melintang di tepi bawah layar; yang terpilih memanjang penuh -->
@@ -1963,14 +1969,13 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
 <section data-lentera class="band faq" id="faq" aria-labelledby="faq-h">
   <div class="wrap faq-wrap">
     <div class="faq-kiri">
-    <h2 class="h2" id="faq-h" data-judul>Yang sering ditanyakan</h2>
+    <h2 class="h2" id="faq-h" data-judul>Tanya jawab</h2>
     <div class="faq-alat">
       <label class="faq-cari"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr-only">Cari pertanyaan</span><input type="search" id="faq-q" placeholder="Cari, mis. biaya, jadwal, tes" autocomplete="off" enterkeyhint="search" aria-controls="faq-tab"></label>
       <p class="faq-info" id="faq-info" aria-live="polite"></p>
     </div>
     <div class="faq-bantu">
-      <p>Pertanyaanmu belum ada di sini? <a href="https://wa.me/628196009333" data-wa="umum" target="_blank" rel="noopener">Tanya Admin lewat WhatsApp</a></p>
-      <p><a class="faq-unduh" href="assets/dokumen/LCDU-Tanya-Jawab.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unduh tanya jawab lengkap (PDF)</a></p>
+      <p>Pertanyaan Anda belum ada di sini? <a href="https://wa.me/628196009333" data-wa="umum" target="_blank" rel="noopener">Tanya Admin lewat WhatsApp</a></p>
     </div>
     </div>
     <div class="faq-kanan">
@@ -1987,7 +1992,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
         <path d="M24 64 Q38 56 52 64" fill="none" stroke="#8C6E22" stroke-width="1.6"/>
         <rect x="15" y="103" width="46" height="7" rx="2" fill="#8C6E22"/><path d="M24 110h28l-8 14h-12z" fill="#A8862E"/><path d="M38 124v14" stroke="#A8862E" stroke-width="2"/><circle cx="38" cy="141" r="3" fill="#A8862E"/></svg></span>
         <div class="laci-dalam" role="tablist" aria-label="Pertanyaan" id="faq-tab"></div>
-        <div class="laci-depan" aria-hidden="true"><i class="orn-band orn-band--sempit laci-pita"></i><span class="laci-plat"><b>Yang sering ditanyakan</b><small>LCDU · 10 kartu</small></span><span class="laci-tarik"></span></div>
+        <div class="laci-depan"><i class="orn-band orn-band--sempit laci-pita" aria-hidden="true"></i><a class="laci-plat" href="assets/dokumen/LCDU-Tanya-Jawab.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Unduh tanya jawab lengkap</b><small>PDF · 2 halaman</small></span></a><span class="laci-tarik" aria-hidden="true"></span></div>
       </div>
     </div>
     </div>
@@ -2028,7 +2033,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
 <section data-lentera="zaitun" class="band donate" id="donasi" aria-labelledby="don-h">
   <div class="wrap donate-wrap">
     <div class="donate-kepala">
-      <h2 class="h2" id="don-h" data-judul>Ikut berdonasi</h2>
+      <h2 class="h2" id="don-h" data-judul>Donasi</h2>
       <p class="lede">Donasi bersifat sukarela dan terpisah dari kontribusi kelas. Ada dua pilihan: untuk Palestina dan untuk pengembangan LCDU.</p>
     </div>
     <!-- Panel AWG. Kalimat HANYA dari fakta di aqsaworkinggroup.com (Profile & pernyataan 21 Agu: berdiri 21 Agustus 2008,
@@ -2541,18 +2546,18 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
     var FAQ = [
       { id: 'jadwaltes', topik: 'tes', tanya: T('Kapan Placement Test diadakan?'),
         jawab: T('Jadwal Placement Test diumumkan oleh Admin LCDU di grup WhatsApp registrasi.') },
-      { id: 'susulan', topik: 'tes', tanya: T('Bagaimana kalau aku tidak bisa ikut jadwal Placement Test?'),
+      { id: 'susulan', topik: 'tes', tanya: T('Bagaimana jika saya tidak bisa mengikuti jadwal Placement Test?'),
         jawab: T('Ada jadwal susulan. Admin LCDU akan mengumumkannya kemudian.') },
       { id: 'bayar', topik: 'biaya', tanya: T('Kapan kontribusi term pertama dibayar?'),
         jawab: T('Setelah hasil Placement Test keluar, bersamaan dengan registrasi.') },
       { id: 'biayalain', topik: 'biaya', tanya: T('Apakah ada biaya lain?'),
         jawab: T('Tidak ada iuran wajib selain kontribusi per term. Kami menerima donasi (tidak diwajibkan) sesuai dengan kesediaan dan kesanggupan.') },
       { id: 'dua', topik: 'belajar', tanya: T('Bolehkah ikut kelas Inggris dan Arab sekaligus?'),
-        jawab: T('Boleh, selama jadwalnya tidak bentrok dan kamu bisa berkomitmen mengikuti keduanya. Kamu perlu mengikuti dua Placement Test: Bahasa Inggris dan Bahasa Arab.') },
+        jawab: T('Boleh, selama jadwalnya tidak bentrok dan Anda bisa berkomitmen mengikuti keduanya. Anda perlu mengikuti dua Placement Test: Bahasa Inggris dan Bahasa Arab.') },
       { id: 'lama', topik: 'belajar', tanya: T('Berapa lama belajar di LCDU?'),
-        jawab: T('LCDU adalah kelas reguler, jadi kamu bisa terus belajar sampai mahir. Setiap 3 bulan (satu term) ada kenaikan sublevel, laporan hasil belajar, dan registrasi untuk term berikutnya.') },
-      { id: 'laporan', topik: 'belajar', tanya: T('Bagaimana perkembangan belajarku dilaporkan?'),
-        jawab: T('Kamu menerima laporan hasil belajar secara berkala, setiap akhir term.') },
+        jawab: T('LCDU adalah kelas reguler, jadi Anda bisa terus belajar sampai mahir. Setiap 3 bulan (satu term) ada kenaikan sublevel, laporan hasil belajar, dan registrasi untuk term berikutnya.') },
+      { id: 'laporan', topik: 'belajar', tanya: T('Bagaimana perkembangan belajar saya dilaporkan?'),
+        jawab: T('Anda menerima laporan hasil belajar secara berkala, setiap akhir term.') },
       { id: 'sertifikat', topik: 'belajar', tanya: T('Apakah ada sertifikat?'),
         jawab: T('Ada, untuk sublevel terakhir dengan nilai minimal 70.') },
       { id: 'buku', topik: 'belajar', tanya: T('Buku apa yang dipakai?'),
@@ -2629,7 +2634,6 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
       if (n && tabs[aktif].hidden) pilih(pertama);
     }
     pilih(0); kartuEl.classList.remove('ganti');
-    var plat = $('.laci-plat small'); if (plat) plat.textContent = T('LCDU · {0} kartu', [FAQ.length]);
     /* lentera gantung berayun hanya saat section terlihat */
     var faqSec = $('#faq');
     if (faqSec && 'IntersectionObserver' in window) new IntersectionObserver(function(en){ faqSec.classList.toggle('hidup', en[0].isIntersecting); }).observe(faqSec);
@@ -2679,7 +2683,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
       g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.16, t + .03); g.gain.setValueAtTime(.16, t + .52); g.gain.linearRampToValueAtTime(0, t + .64);
       o.connect(g); g.connect(actx.destination); o.start(t); o.stop(t + .66);
       ptK.classList.add('bunyi'); setTimeout(function(){ ptK.classList.remove('bunyi'); }, 700);
-      ket.textContent = T('Nada diputar. Terdengar jelas? Speaker atau headset kamu siap.');
+      ket.textContent = T('Nada diputar. Terdengar jelas? Speaker atau headset Anda siap.');
     });
   }
 

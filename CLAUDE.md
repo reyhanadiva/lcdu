@@ -634,3 +634,15 @@ Pemilik memilih per slide (slide 2 "gabung Pengantar + Kenapa" DITOLAK). Keputus
   kiri (7) | teks kanan (5) di atas #1E1B17. Label "Foto ilustrasi" & foto stok zaitun dihapus. Perlu izin AWG (README).
 - Ejaan: **Tsara Desiana Kania** (bukan "Taara Dewiana").
 
+## Sesi 3 Des 2026 (2): sapaan "Anda", judul, foto seragam
+- **Sapaan = "Anda"** (keputusan pemilik): tidak ada "kamu", akhiran "-mu" (untukmu, kelasmu, Ceritamu…), "aku", "-ku" di
+  teks halaman, aria/alt, teks buatan skrip, meta, PDF tanya jawab. Pertanyaan FAQ berbentuk orang pertama = "saya".
+  Kamus EN/AR dipetakan ulang ke kunci baru (terjemahan tetap). Teks baru WAJIB memakai "Anda".
+- **Judul setelah Beasiswa** (pemilik: judul potongan kalimat "aneh"): Testimoni "Cerita pelajar LCDU", Tim "Guru dan Komite
+  LCDU", FAQ "Tanya jawab", Donasi "Donasi"; Pilih kelas "Pilih kelas". Amanah tetap teks slide tim LCDU ("… untuk Anda.").
+- **Plat laci FAQ = tombol unduh PDF** (`a.laci-plat[download]`, ikon + "Unduh tanya jawab lengkap" / "PDF · 2 halaman",
+  ≥ 44px); tautan unduh di `.faq-bantu` dihapus (tidak dobel); `.laci-depan` tidak lagi `aria-hidden` (pita & pegangan tetap).
+- **Foto tim diseragamkan** (pemilik: "Arie gelap, peletakan beda-beda; acuan Catur"): dari sumber 2000 px, deteksi wajah
+  (OpenCV Haar), potong 4:5 dengan lebar wajah = 42,7% lebar foto, pusat wajah di tengah horizontal & 38% tinggi (proporsi
+  potret Catur); terang wajah (L* LAB rata-rata) disamakan ke 110/255 lewat gamma pada L saja. Foto baru wajib diproses sama.
+
