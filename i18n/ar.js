@@ -13,7 +13,6 @@ window.LCDU_KAMUS.ar = {
   "<0>Beasiswa</0>": "<0>المنحة</0>",
   "<0>Cara bergabung</0>": "<0>طريقة الانضمام</0>",
   "<0>Tim</0>": "<0>الفريق</0>",
-  "<0>FAQ</0>": "<0>الأسئلة الشائعة</0>",
   "<0>Donasi</0>": "<0>التبرع</0>",
   "Daftar": "سجِّل",
   "Kelas Bahasa Arab & Inggris untuk dakwah dan umat.": "دروسٌ في اللغتين العربية والإنجليزية للدعوة والأمّة.",
@@ -111,7 +110,6 @@ window.LCDU_KAMUS.ar = {
   "Komposisi soal, sama untuk tes Inggris dan Arab: 70 soal": "توزيع الأسئلة، وهو نفسه في اختباري الإنجليزية والعربية: 70 سؤالًا",
   "Cerita siswa LCDU": "قصص طلاب LCDU",
   "Cari, mis. biaya, jadwal, tes": "ابحث، مثلًا: الرسوم، المواعيد، الاختبار",
-  "Pertanyaan": "الأسئلة",
   "Bantuan cepat": "مساعدة سريعة",
   "Ke slide {0} dari {1}": "انتقل إلى الشريحة {0} من {1}",
   "{0} dari {1}": "{0} من {1}",
@@ -203,7 +201,6 @@ window.LCDU_KAMUS.ar = {
   "Cerita pelajar LCDU": "قصص طلاب LCDU",
   "Cerita berikutnya bisa datang dari Anda.": "القصة القادمة قد تكون قصتك.",
   "Guru dan Komite LCDU": "المعلّمون ولجنة LCDU",
-  "Tanya jawab": "أسئلة وأجوبة",
   "Pertanyaan Anda belum ada di sini? <0>Tanya Admin lewat WhatsApp</0>": "لم تجد سؤالك؟ <0>اسأل المشرف عبر واتساب</0>",
   "Nada diputar. Terdengar jelas? Speaker atau headset Anda siap.": "شُغِّلت النغمة. هل سمعتها بوضوح؟ مكبّر الصوت أو السمّاعة جاهز.",
   "Dalam sekali duduk, tanpa penerjemah otomatis atau bantuan orang lain. Hasilnya menentukan kelas Anda.": "في جلسة واحدة، دون ترجمة آلية أو مساعدة من أحد. ونتيجتك تحدّد فصلك.",
@@ -216,6 +213,9 @@ window.LCDU_KAMUS.ar = {
   "Bagaimana perkembangan belajar saya dilaporkan?": "كيف يُبلَّغ عن تقدّمي في التعلّم؟",
   "Anda menerima laporan hasil belajar secara berkala, setiap akhir term.": "تتلقى تقريرًا عن نتائج تعلّمك بانتظام، في نهاية كل فصل دراسي.",
   "<0>Cerita Anda</0><1>halaman ini masih kosong</1>": "<0>قصتك</0><1>هذه الصفحة ما زالت فارغة</1>",
-  "<0/><1><2/><3><4>Unduh tanya jawab lengkap</4><5>PDF · 2 halaman</5></3></1><6/>": "<0/><1><2/><3><4>حمّل الأسئلة والأجوبة كاملة</4><5>PDF · صفحتان، بالإندونيسية</5></3></1><6/>"
+  "Pertanyaan yang sering diajukan": "الأسئلة الشائعة",
+  "<0/><1><2/><3><4>Unduh semua pertanyaan</4><5>PDF · 2 halaman</5></3></1><6/>": "<0/><1><2/><3><4>حمّل جميع الأسئلة</4><5>PDF · صفحتان، بالإندونيسية</5></3></1><6/>",
+  "<0>Pertanyaan</0>": "<0>الأسئلة الشائعة</0>",
+  "Pertanyaan": "الأسئلة الشائعة"
  }
 };

@@ -644,5 +644,8 @@ Pemilik memilih per slide (slide 2 "gabung Pengantar + Kenapa" DITOLAK). Keputus
   ≥ 44px); tautan unduh di `.faq-bantu` dihapus (tidak dobel); `.laci-depan` tidak lagi `aria-hidden` (pita & pegangan tetap).
 - **Foto tim diseragamkan** (pemilik: "Arie gelap, peletakan beda-beda; acuan Catur"): dari sumber 2000 px, deteksi wajah
   (OpenCV Haar), potong 4:5 dengan lebar wajah = 42,7% lebar foto, pusat wajah di tengah horizontal & 38% tinggi (proporsi
-  potret Catur); terang wajah (L* LAB rata-rata) disamakan ke 110/255 lewat gamma pada L saja. Foto baru wajib diproses sama.
+  potret Catur); terang kulit (L* LAB, 60% tengah kotak wajah) dinaikkan ke minimal 128/255 lewat gamma pada L saja — **tidak pernah
+  digelapkan** (versi pertama menggelapkan Syahril & Afdholul; pemilik: "terlalu gelap"); Arie 128. Foto baru wajib diproses sama.
+- **FAQ dalam bahasa Indonesia** (pemilik: "tanya jawab kurang oke"): judul "Pertanyaan yang sering diajukan", navbar & footer
+  "Pertanyaan" (EN tetap "FAQ"), tombol laci "Unduh semua pertanyaan", judul PDF sama.
 

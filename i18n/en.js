@@ -13,7 +13,6 @@ window.LCDU_KAMUS.en = {
   "<0>Beasiswa</0>": "<0>Scholarship</0>",
   "<0>Cara bergabung</0>": "<0>How to join</0>",
   "<0>Tim</0>": "<0>Team</0>",
-  "<0>FAQ</0>": "<0>FAQ</0>",
   "<0>Donasi</0>": "<0>Donate</0>",
   "Daftar": "Register",
   "Kelas Bahasa Arab & Inggris untuk dakwah dan umat.": "Arabic & English classes for da'wah and the ummah.",
@@ -111,7 +110,6 @@ window.LCDU_KAMUS.en = {
   "Komposisi soal, sama untuk tes Inggris dan Arab: 70 soal": "Question breakdown, the same for the English and Arabic tests: 70 questions",
   "Cerita siswa LCDU": "LCDU student stories",
   "Cari, mis. biaya, jadwal, tes": "Search, e.g. fee, schedule, test",
-  "Pertanyaan": "Questions",
   "Bantuan cepat": "Quick help",
   "Ke slide {0} dari {1}": "Go to slide {0} of {1}",
   "{0} dari {1}": "{0} of {1}",
@@ -203,7 +201,6 @@ window.LCDU_KAMUS.en = {
   "Cerita pelajar LCDU": "LCDU student stories",
   "Cerita berikutnya bisa datang dari Anda.": "The next story could be yours.",
   "Guru dan Komite LCDU": "Teachers and LCDU Committee",
-  "Tanya jawab": "Questions and answers",
   "Pertanyaan Anda belum ada di sini? <0>Tanya Admin lewat WhatsApp</0>": "Can't find your question? <0>Ask the Admin on WhatsApp</0>",
   "Nada diputar. Terdengar jelas? Speaker atau headset Anda siap.": "Tone played. Heard it clearly? Your speakers or headset are ready.",
   "Dalam sekali duduk, tanpa penerjemah otomatis atau bantuan orang lain. Hasilnya menentukan kelas Anda.": "In one sitting, without auto-translation or help from anyone. Your result determines your class.",
@@ -216,6 +213,9 @@ window.LCDU_KAMUS.en = {
   "Bagaimana perkembangan belajar saya dilaporkan?": "How is my progress reported?",
   "Anda menerima laporan hasil belajar secara berkala, setiap akhir term.": "You receive a learning report regularly, at the end of every term.",
   "<0>Cerita Anda</0><1>halaman ini masih kosong</1>": "<0>Your story</0><1>this page is still blank</1>",
-  "<0/><1><2/><3><4>Unduh tanya jawab lengkap</4><5>PDF · 2 halaman</5></3></1><6/>": "<0/><1><2/><3><4>Download the full Q&amp;A</4><5>PDF · 2 pages, in Indonesian</5></3></1><6/>"
+  "Pertanyaan yang sering diajukan": "Frequently asked questions",
+  "<0/><1><2/><3><4>Unduh semua pertanyaan</4><5>PDF · 2 halaman</5></3></1><6/>": "<0/><1><2/><3><4>Download all questions</4><5>PDF · 2 pages, in Indonesian</5></3></1><6/>",
+  "<0>Pertanyaan</0>": "<0>FAQ</0>",
+  "Pertanyaan": "FAQ"
  }
 };
