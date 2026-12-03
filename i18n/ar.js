@@ -96,7 +96,6 @@ window.LCDU_KAMUS.ar = {
   "Aqsa Working Group (AWG)": "مجموعة عمل الأقصى (AWG)",
   "AWG didirikan pada 21 Agustus 2008 di Jakarta untuk mewadahi upaya kaum muslimin bagi pembebasan Masjid Al-Aqsa dan kemerdekaan Palestina, dengan fokus sosial, edukasi, dan kemanusiaan.": "تأسّست AWG في 21 أغسطس 2008 في جاكرتا لتجمع جهود المسلمين من أجل تحرير المسجد الأقصى واستقلال فلسطين، مع تركيزٍ اجتماعي وتعليمي وإنساني.",
   "Kunjungi situs AWG<0> (Aqsa Working Group, buka di tab baru)</0><1> →</1>": "زُر موقع AWG<0> (مجموعة عمل الأقصى، يُفتح في علامة تبويب جديدة)</0><1> ←</1>",
-  "Foto ilustrasi": "صورة توضيحية",
   "<0>Lembar setoran</0><1>Donasi untuk Palestina</1>": "<0>قسيمة الإيداع</0><1>التبرع لفلسطين</1>",
   "Bank": "البنك",
   "Nomor rekening": "رقم الحساب",
@@ -218,6 +217,8 @@ window.LCDU_KAMUS.ar = {
   "Buku apa yang dipakai?": "ما الكتب المستخدمة؟",
   "Bahasa Inggris: Speakout Third Edition (Pearson). Bahasa Arab: Al-'Arabiyyah Bayna Yadayk.": "الإنجليزية: Speakout Third Edition (Pearson). العربية: العربية بين يديك.",
   "Seperti apa cara belajarnya?": "ما أسلوب التعليم؟",
-  "Kami memakai pendekatan komunikatif (communicative language teaching) yang berpusat pada siswa (student-centered learning).": "نعتمد المنهج التواصلي المتمركز حول الطالب (communicative language teaching وstudent-centered learning)."
+  "Kami memakai pendekatan komunikatif (communicative language teaching) yang berpusat pada siswa (student-centered learning).": "نعتمد المنهج التواصلي المتمركز حول الطالب (communicative language teaching وstudent-centered learning).",
+  "Peserta kegiatan Aqsa Working Group berfoto bersama, mengenakan syal keffiyeh": "مشاركون في فعالية لمجموعة عمل الأقصى (AWG) في صورة جماعية، يرتدون أوشحة الكوفية",
+  "Foto ilustrasi": "صورة توضيحية"
  }
 };

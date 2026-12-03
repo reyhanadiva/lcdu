@@ -622,3 +622,15 @@ Pemilik memilih per slide (slide 2 "gabung Pengantar + Kenapa" DITOLAK). Keputus
 - **Perlu verifikasi**: nama pemilik rekening — web lama "Yayasan **Cerdas Taqwa** Kreatif" vs nama resmi "Yayasan Taqwa
   Cerdas Kreatif" (situs memakai yang resmi).
 
+## Sesi 3 Des 2026: foto tim, foto AWG, perbaikan pita Tim
+- **Foto tim asli** (`assets/team/`, manifest): 8 orang dari OneDrive `Picture/LCDU Teachers Nov 2026/JPG` (pemetaan sesi →
+  nama dari pemilik). Dipilih seragam polo LCDU, menghadap kamera; dipotong setengah badan 4:5 dari salinan 2000 px
+  (DSC01131 Rahmat, 00412 Arie, 00938 Catur, 01068 Ihsan, 01084 Agus S., 01117 Syahril, 01635 Nina, 03001 Afdholul).
+  8 orang lain masih siluet (README).
+- **Pita wajah Tim** terpotong sejak anggota ke-16: ≥ 1200px semua wajah WAJIB muat → wajah 56px, celah 3px (±1150 dari
+  1176 px). HP dengan foto: keterangan `max-width: calc(40% + 30px)`, nama 1,15–1,5rem (nama panjang tidak tertimpa bingkai).
+- **Panel AWG** = foto ASLI kegiatan AWG dari pemilik (`assets/photos/awg-kegiatan-*`, crop di `build-photos.mjs`, manifest
+  kini digabung). Karena berisi wajah, foto TIDAK ditimpa teks/scrim: < 1100px foto di atas + teks di bawah; ≥ 1100px foto
+  kiri (7) | teks kanan (5) di atas #1E1B17. Label "Foto ilustrasi" & foto stok zaitun dihapus. Perlu izin AWG (README).
+- Ejaan: **Tsara Desiana Kania** (bukan "Taara Dewiana").
+

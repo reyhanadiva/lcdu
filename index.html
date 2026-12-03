@@ -1166,18 +1166,19 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 .tim-galeri{position:relative;z-index:3;display:flex;justify-content:flex-start;gap:clamp(18px,2.2vw,28px);margin-top:-52px;padding:0 16px 4px;min-width:0;
   overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
 .tim-galeri::-webkit-scrollbar{display:none}
+/* ≥ 1200px semua wajah WAJIB muat tanpa geser (16 orang: 56px + celah 3px ≈ 1150 px dari 1176). Tambah orang → cek ulang lebar. */
 .tim-kelompok{flex:none;display:grid;gap:0;min-width:0}
 /* tengah bila muat, mulai dari kiri bila meluap (justify-content:center akan membuat awal pita tak terjangkau) */
 .tim-kelompok:first-child{margin-left:auto}.tim-kelompok:last-child{margin-right:auto}
 .tim-label{margin-top:-8px!important}
-.tim-wajah{list-style:none;margin:0;padding:6px 4px;display:flex;gap:4px}
+.tim-wajah{list-style:none;margin:0;padding:6px 4px;display:flex;gap:3px}
 .tim-label{display:flex;align-items:baseline;gap:8px;margin:0;padding-top:8px;border-top:1.5px solid var(--ink);font-family:var(--f-body);font-weight:700;font-size:.8rem;
   letter-spacing:.02em;color:var(--ink);white-space:nowrap}
 .tim-ar{font-family:var(--f-ar);font-weight:400;font-size:1.05rem;line-height:1;color:var(--zamrud-ink);opacity:.85}
 /* tombol = bingkai kertas 3px (memisahkan wajah dari layar berwarna sama); clip-path di tombol memotong atas-bawah */
 .tim-wajah-btn{display:block;padding:3px;border:0;background:var(--paper);color:inherit;font:inherit;cursor:pointer;border-radius:8px;
   clip-path:inset(18px 0 18px 0 round 8px);transition:clip-path .38s var(--ease)}
-.tim-wajah-isi{position:relative;display:grid;place-items:center;width:60px;height:100px;overflow:hidden;border-radius:5px;background:var(--tk) url(assets/ornaments/kain-jaring-tipis-putih.svg) 0 0/16px 16px repeat;
+.tim-wajah-isi{position:relative;display:grid;place-items:center;width:56px;height:100px;overflow:hidden;border-radius:5px;background:var(--tk) url(assets/ornaments/kain-jaring-tipis-putih.svg) 0 0/16px 16px repeat;
   color:#fff}
 .tim-wajah-isi picture,.tim-wajah-isi img{position:absolute;inset:0;display:block;width:100%;height:100%}
 .tim-wajah-isi img{object-fit:cover;object-position:50% 30%}
@@ -1201,6 +1202,10 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
   .tim-layar-ini{font-size:clamp(1.6rem,8vw,2.4rem)}
   .tim-layar-bingkai{right:14px;top:18px;bottom:54px}
   .tim-sorot{max-width:56%;padding-right:0}
+  /* dengan foto asli: keterangan hanya di kiri bingkai (bingkai ±0,6 × lebar layar) supaya nama panjang tidak tertimpa */
+  .tim-cine.ada-foto .tim-sorot{max-width:calc(40% + 30px)}
+  .tim-cine.ada-foto .tim-sorot-nama{font-size:clamp(1.15rem,5.2vw,1.5rem);line-height:1.08}
+  .tim-cine.ada-foto .tim-sorot-peran{font-size:.9rem}
 }
 @media (prefers-reduced-motion: reduce){.tim-wajah-btn{transition:none}.tim-layar-isi,.tim-sorot{animation:none!important}}
 
@@ -1395,14 +1400,12 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
    struk Biaya (struk putih tegak bersobek bawah). donasi.siapTayang = false → lembar diganti satu kalimat + WhatsApp. */
 .donate-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,48px)}
 .donate-kepala{display:grid;gap:16px;max-width:60ch}
-/* panel AWG: blok lebar bernuansa malam; foto stok ilustrasi + scrim gelap hangat; teks putih (kontras ≥ 7:1 di atas scrim) */
-.awg-panel{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(260px,26vw,340px);display:grid;align-items:end;border-radius:4px;color:#F3EFE8;
-  box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 18%,transparent)}
-.awg-foto,.awg-foto img{position:absolute;inset:0;width:100%;height:100%}
-.awg-foto{z-index:-2}
-.awg-foto img{object-fit:cover;object-position:50% 45%}
-.awg-panel::before{content:"";position:absolute;inset:0;z-index:-1;
-  background:linear-gradient(90deg,rgba(20,18,15,.92) 0%,rgba(20,18,15,.82) 42%,rgba(20,18,15,.35) 75%,rgba(20,18,15,.15)),linear-gradient(0deg,rgba(20,18,15,.6),transparent 60%)}
+/* panel AWG (revisi 3 Des 2026): foto ASLI kegiatan AWG dari pemilik — berisi wajah orang, jadi TIDAK ditutup teks/scrim.
+   HP & tablet: foto di atas, teks di bawah; ≥ 1100px: foto kiri (7, rasio asli sebagai tinggi minimum) | teks kanan (5). Teks putih di atas #1E1B17 (≥ 14:1). */
+.awg-panel{display:grid;overflow:hidden;border-radius:4px;color:#F3EFE8;background:#1E1B17;box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 18%,transparent)}
+.awg-foto{margin:0;order:-1;aspect-ratio:1600/806;background:#2a2620}
+.awg-foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+@media (min-width:1100px){.awg-panel{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.awg-foto{aspect-ratio:auto;min-width:0}.awg-isi{align-self:center}}
 .awg-isi{display:grid;gap:12px;max-width:560px;padding:clamp(22px,3.4vw,44px)}
 .awg-logo{display:block;height:48px;width:auto}
 .awg-logo[hidden]{display:none}
@@ -1410,7 +1413,6 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 .awg-kalimat{font-size:var(--step-0);line-height:1.55;color:rgba(243,239,232,.9)}
 .awg-tautan{justify-self:start;margin-top:4px;padding:10px 0;margin-bottom:-10px;font-weight:700;color:var(--kunyit);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em}
 .awg-tautan:hover{color:#FFE7B0}
-.awg-ket{position:absolute;right:12px;bottom:10px;font-size:.75rem;color:rgba(243,239,232,.8);text-shadow:0 1px 4px rgba(0,0,0,.6)}
 @media (max-width:899px){.awg-panel::before{background:linear-gradient(0deg,rgba(20,18,15,.94) 0%,rgba(20,18,15,.85) 55%,rgba(20,18,15,.45) 100%)}}
 .donate-grid{display:grid;gap:clamp(28px,4vw,48px)}
 @media (min-width:900px){.donate-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,4vw,56px);row-gap:0;align-items:stretch}.donate-grid .donate-tunda{grid-column:1/-1}
@@ -2034,14 +2036,13 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
          kemanusiaan), dicek 13 Nov 2026. Foto = stok ilustrasi (Pexels, SEMENTARA), bukan dokumentasi AWG. Logo AWG hanya
          bila site-config.js punya donasi.logo (izin AWG). -->
     <div class="awg-panel">
-      <picture class="awg-foto"><source type="image/avif" srcset="assets/photos/zaitun-480.avif 480w, assets/photos/zaitun-960.avif 960w, assets/photos/zaitun-1600.avif 1600w" sizes="(min-width:1240px) 1176px, 100vw"><img src="assets/photos/zaitun-960.webp" srcset="assets/photos/zaitun-480.webp 480w, assets/photos/zaitun-960.webp 960w, assets/photos/zaitun-1600.webp 1600w" sizes="(min-width:1240px) 1176px, 100vw" width="960" height="640" alt="Kebun zaitun tua dengan batang berpilin, diterpa cahaya matahari sore" loading="lazy" decoding="async"></picture>
+      <figure class="awg-foto"><picture><source type="image/avif" srcset="assets/photos/awg-kegiatan-480.avif 480w, assets/photos/awg-kegiatan-960.avif 960w, assets/photos/awg-kegiatan-1600.avif 1600w" sizes="(min-width:1240px) 700px, (min-width:900px) 58vw, 100vw"><img src="assets/photos/awg-kegiatan-960.webp" srcset="assets/photos/awg-kegiatan-480.webp 480w, assets/photos/awg-kegiatan-960.webp 960w, assets/photos/awg-kegiatan-1600.webp 1600w" sizes="(min-width:1240px) 700px, (min-width:900px) 58vw, 100vw" width="1600" height="806" alt="Peserta kegiatan Aqsa Working Group berfoto bersama, mengenakan syal keffiyeh" loading="lazy" decoding="async"></picture></figure>
       <div class="awg-isi">
         <img class="awg-logo" id="awg-logo" alt="" hidden>
         <h3 class="awg-nama" data-cfg-text="donasi.mitra">Aqsa Working Group (AWG)</h3>
         <p class="awg-kalimat">AWG didirikan pada 21 Agustus 2008 di Jakarta untuk mewadahi upaya kaum muslimin bagi pembebasan Masjid Al-Aqsa dan kemerdekaan Palestina, dengan fokus sosial, edukasi, dan kemanusiaan.</p>
         <a class="awg-tautan" href="https://aqsaworkinggroup.com/" data-cfg-href="donasi.url">Kunjungi situs AWG<span class="sr-only"> (Aqsa Working Group, buka di tab baru)</span><span aria-hidden="true"> →</span></a>
       </div>
-      <small class="awg-ket">Foto ilustrasi</small>
     </div>
     <!-- Dua lembar setoran (revisi pemilik, Des 2026): Palestina (melalui AWG) & pengembangan LCDU. Rekening dari
          site-config.js (rekening / rekeningLcdu). Alur empat lentera dihapus ("sederhanakan, tidak perlu menjelaskan"). -->
@@ -2819,7 +2820,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
     ['Alexandria Cempaka Harum','Guru Bahasa Inggris','en',['TKT']],
     ['Ridha Fadilah','Guru Bahasa Inggris','en',['TKT']],
     ['Astria Muzdalifah','Guru Bahasa Inggris','en',['TKT','DELTA M1']],
-    ['Taara Dewiana Kania','Guru Bahasa Inggris','en',['TKT','CELTA']],
+    ['Tsara Desiana Kania','Guru Bahasa Inggris','en',['TKT','CELTA']],
     ['Muhammad Edwar Kartakusuma','Guru Bahasa Inggris','en',['TKT']]
   ];
   /* Tim berbasis foto: kelompok = kelompok pertama di TEAM ('mgmt en' → Pengelola). Klik/ketuk (atau arahkan kursor

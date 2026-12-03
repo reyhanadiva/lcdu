@@ -169,7 +169,8 @@ Diurutkan menurut prioritas. Data di bawah **sengaja tidak ditampilkan** sampai 
 - [ ] **Alamat kantor**: konfirmasi "Jl. Diponegoro No. 48, Citarum, Bandung Wetan, Kota Bandung 40115" (site-config.js `kantor`).
 - [ ] **Izin tertulis** setiap penulis testimoni untuk **foto dan kutipan**, dan anggota tim untuk fotonya.
 - [ ] **Persetujuan orang tua/wali** untuk siswa **di bawah 18 tahun** (usia minimal kini 15) — prosedur dari Yayasan.
-- [ ] **Logo & foto resmi AWG beserta izin tertulis** → `donasi.logo`. Sekarang: foto stok ilustrasi, tanpa logo.
+- [ ] **Izin AWG** untuk foto kegiatan di panel AWG (`assets/photos/awg-kegiatan-*`, dari pemilik 3 Des 2026; berisi wajah
+  banyak orang) dan, bila ada, logo resmi → `donasi.logo`.
 - [ ] **Ketentuan penggunaan gambar ChatGPT** untuk keperluan lembaga (gambar hero; aset 3D di arsip).
 
 **2. Verifikasi fakta yang sudah tampil**
@@ -184,8 +185,8 @@ Diurutkan menurut prioritas. Data di bawah **sengaja tidak ditampilkan** sampai 
   komitmen di formulir registrasi supaya amanah ini punya mekanisme nyata.
 - [ ] **Nomor WhatsApp admin** 0819-6009-333 (dari lcdu.org).
 - [ ] **Format nomor rekening** saat disalin (angka tanpa titik: `1010118394`).
-- [ ] **Ejaan 5 nama guru** (dibaca dari screenshot resolusi rendah): Alexandria Cempaka Harum, Ridha Fadilah, Astria
-  Muzdalifah, Taara Dewiana Kania, Muhammad Edwar Kartakusuma.
+- [ ] **Ejaan 4 nama guru** (dibaca dari screenshot resolusi rendah): Alexandria Cempaka Harum, Ridha Fadilah, Astria
+  Muzdalifah, Muhammad Edwar Kartakusuma. (Tsara Desiana Kania sudah dikoreksi pemilik, 3 Des 2026.)
 - [ ] **Ejaan resmi kepanjangan**: "Language Course for Da'wah dan Ummah" (`lcdu.namaLengkap`, `<title>`, meta) vs "&"
   (situs saudara; teks pembaca layar hero). Pilih SATU, samakan di semua tempat.
 - [ ] **Isi tulisan foto kaligrafi** (stok) dicek guru Arab.
@@ -204,7 +205,11 @@ Diurutkan menurut prioritas. Data di bawah **sengaja tidak ditampilkan** sampai 
 
 **4. Aset**
 - [ ] **Foto asli LCDU** pengganti foto stok (Pengantar, Kenapa, Pilih kelas, panel AWG) dan potret asli testimoni.
-- [ ] **Potret tim**: 130 foto sesi foto Nov 2026 ada di OneDrive admin_lcdu_org (`Picture/LCDU Teachers Nov 2026`), menunggu nama per sesi.
+- [x] **Potret tim** (3 Des 2026): 8 orang dari sesi foto Nov 2026 → `assets/team/` (Rahmat Ependi, Arie, Catur Nugraha R.,
+  Ihsan Ibadurrahman, Agus Saefullah, Syahril Hermansyah, Nina Fatimah, Muhammad Afdholul Ihsan).
+- [ ] **Potret yang belum ada**: Agus Rustandi, Russel Lavin, Eggy Nurginanjar Nugraha, Alexandria Cempaka Harum, Ridha Fadilah,
+  Astria Muzdalifah, Tsara Desiana Kania, Muhammad Edwar Kartakusuma. Potong 4:5 setengah badan → `<slug>.jpg` →
+  `node tools/build-photos.mjs --potret <folder> team`.
 - [ ] **Berkas vektor logo** resmi (SVG/AI/PDF) dari pembuat logo.
 
 ## Ditunda

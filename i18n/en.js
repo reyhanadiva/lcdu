@@ -96,7 +96,6 @@ window.LCDU_KAMUS.en = {
   "Aqsa Working Group (AWG)": "Aqsa Working Group (AWG)",
   "AWG didirikan pada 21 Agustus 2008 di Jakarta untuk mewadahi upaya kaum muslimin bagi pembebasan Masjid Al-Aqsa dan kemerdekaan Palestina, dengan fokus sosial, edukasi, dan kemanusiaan.": "AWG was founded on 21 August 2008 in Jakarta to bring together Muslims' efforts for the liberation of Masjid Al-Aqsa and the independence of Palestine, with a social, educational and humanitarian focus.",
   "Kunjungi situs AWG<0> (Aqsa Working Group, buka di tab baru)</0><1> →</1>": "Visit the AWG website<0> (Aqsa Working Group, opens in a new tab)</0><1> →</1>",
-  "Foto ilustrasi": "Illustrative photo",
   "<0>Lembar setoran</0><1>Donasi untuk Palestina</1>": "<0>Deposit slip</0><1>Donation for Palestine</1>",
   "Bank": "Bank",
   "Nomor rekening": "Account number",
@@ -218,6 +217,8 @@ window.LCDU_KAMUS.en = {
   "Buku apa yang dipakai?": "Which books are used?",
   "Bahasa Inggris: Speakout Third Edition (Pearson). Bahasa Arab: Al-'Arabiyyah Bayna Yadayk.": "English: Speakout Third Edition (Pearson). Arabic: Al-'Arabiyyah Bayna Yadayk.",
   "Seperti apa cara belajarnya?": "What is the teaching approach?",
-  "Kami memakai pendekatan komunikatif (communicative language teaching) yang berpusat pada siswa (student-centered learning).": "We use a communicative, student-centred approach (communicative language teaching and student-centred learning)."
+  "Kami memakai pendekatan komunikatif (communicative language teaching) yang berpusat pada siswa (student-centered learning).": "We use a communicative, student-centred approach (communicative language teaching and student-centred learning).",
+  "Peserta kegiatan Aqsa Working Group berfoto bersama, mengenakan syal keffiyeh": "Participants at an Aqsa Working Group event pose together, wearing keffiyeh scarves",
+  "Foto ilustrasi": "Illustrative photo"
  }
 };

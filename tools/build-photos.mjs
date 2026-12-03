@@ -57,11 +57,15 @@ const FOTO = {
   aqsa: { crop: [0, 0.28, 1, 1] },           // buang cakrawala kota modern, sisakan Al-Aqsa, Kubah & tembok
   keffiyeh: {},
   'guru-papan': {},
+  // Foto ASLI kegiatan AWG dari pemilik (3 Des 2026) — bukan stok. Buang langit-langit & bayangan kamera di pojok kanan atas.
+  'awg-kegiatan': { crop: [0, 0.245, 1, 1] },
 };
 
 if (!SRC) { console.error('Pakai: node build-photos.mjs <folder-jpg-asli>'); process.exit(1); }
 fs.mkdirSync(OUT, { recursive: true });
-const manifest = {};
+// manifest digabung: menjalankan dengan folder berisi sebagian foto tidak menghapus entri foto lain
+const manifestPath = path.join(OUT, 'manifest.json');
+const manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf8')) : {};
 for (const [nama, cfg] of Object.entries(FOTO)) {
   const file = path.join(SRC, nama + '.jpg');
   if (!fs.existsSync(file)) { console.warn('lewati (tidak ada):', file); continue; }
@@ -78,4 +82,4 @@ for (const [nama, cfg] of Object.entries(FOTO)) {
   }
   console.log(nama, area.width + '×' + area.height, widths.join(','));
 }
-fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
+fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
