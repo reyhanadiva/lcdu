@@ -553,10 +553,16 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 @keyframes intro-nyala{from{--p:0}to{--p:1}}
 @supports (animation-timeline: view()){.gerak .intro-kalimat{animation:intro-nyala linear both;animation-timeline:view();animation-range:cover 18% cover 50%}}
 /* satu baris kecil tanpa kotak: daun zaitun + teks + garis keffiyeh tipis */
-.intro-yayasan{display:flex;align-items:center;gap:.6em;margin-top:clamp(28px,4vw,48px);font-size:var(--step--1);font-weight:600;color:var(--ink-soft)}
+.intro-yayasan{display:flex;align-items:center;gap:clamp(12px,1.4vw,18px);margin-top:clamp(28px,4vw,48px);font-size:var(--step--1);font-weight:600;color:var(--ink-soft)}
 /* tautan Yayasan (Pengantar & footer): garis bawah jelas, fokus keyboard kunyit (global :focus-visible) */
 .tautan-yayasan{color:var(--ink);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.22em;text-decoration-color:color-mix(in srgb,currentColor 70%,transparent)}
 .tautan-yayasan:hover{text-decoration-thickness:2.5px;text-decoration-color:currentColor}
+/* logo Yayasan (pemilik, 4 Des 2026): di samping kalimat Yayasan — bukan pita terpisah (dobel). Tautan sama dengan nama
+   Yayasan di kalimat, jadi logo disembunyikan dari pembaca layar & Tab (tautan teks sudah cukup). */
+.intro-logo{flex:none;display:block;border-radius:6px;transition:transform .3s var(--ease)}
+.intro-logo img{display:block;width:auto;height:clamp(56px,5vw,72px)}
+@media (hover:hover){.intro-logo:hover{transform:translateY(-2px)}}
+@media (prefers-reduced-motion: reduce){.intro-logo{transition:none}}
 .intro-yayasan .orn-band{flex:1;min-width:40px;max-width:200px;height:10px;color:var(--semangka-tua);-webkit-mask-size:20px 10px;mask-size:20px 10px}
 .intro-seni{justify-self:end;width:min(72vw,320px)}
 .intro-seni .frame-arch{color:var(--kulit)}
@@ -831,18 +837,6 @@ html:root .nav.di-hero .logo-dark{display:block!important;filter:drop-shadow(0 1
 .gabung-kepala{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between}
 /* ===== JARINGAN PENDIDIKAN (akhir Pengantar): label kecil | enam sel bergaris tipis; logo resmi bila ada, selain itu
    nama unit sebagai tulisan (Fraunces). Hover: naik 2px + penuh (transform/opacity saja). ===== */
-.jaringan{position:relative;z-index:1;display:flex;align-items:center;gap:clamp(14px,2vw,28px);margin-top:clamp(0px,.8vw,10px);padding-top:clamp(12px,1.4vw,16px);border-top:1px solid var(--line)}
-.jaringan-label{font-size:.82rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
-/* pita = SATU logo Yayasan (pemilik, 4 Des 2026); logo bulat-bintang memuat tulisan kecil, jadi lebih besar dari logo unit dulu */
-.jaringan-daftar{list-style:none;margin:0;padding:0;display:flex}
-.jaringan-daftar a{display:grid;place-items:center;min-height:44px;padding:6px;color:var(--ink);text-decoration:none;opacity:.92;transition:opacity .25s ease,transform .3s var(--ease)}
-.jaringan-daftar a:hover,.jaringan-daftar a:focus-visible{opacity:1;transform:translateY(-2px)}
-.jaringan-daftar a:focus-visible{outline:3px solid var(--kunyit);outline-offset:2px;border-radius:6px}
-.jaringan-daftar img{display:block;width:auto;height:clamp(64px,6vw,88px)}
-.jw{display:grid;gap:2px;line-height:1.05}
-.jw b{font-family:var(--f-display);font-weight:700;font-size:clamp(1.1rem,.95rem + .4vw,1.35rem);letter-spacing:-.01em;white-space:nowrap}
-.jw small{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);white-space:nowrap}
-@media (prefers-reduced-motion: reduce){.jaringan-daftar a{transition:opacity .2s}.jaringan-daftar a:hover{transform:none}}
 /* ===== AMANAH BEASISWA (sesi 19 Nov, revisi "jangan corny"): judul + pengantar | tiga ketentuan bernomor Arab ===== */
 .amanah{padding-top:calc(var(--jarak-section) * 1.2)}
 .amanah-grid{display:grid;gap:clamp(28px,4vw,64px)}
@@ -1648,7 +1642,7 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
         <span class="sr-only">Belajar Bahasa Arab dan Inggris. Online. Dengan beasiswa.</span>
         <span aria-hidden="true"><span class="intro-l1"><span class="k" style="--i:0">Belajar</span> <span class="k" style="--i:1">Bahasa</span> <span class="k k-ar" style="--i:2">Arab</span> <span class="k" style="--i:3">dan</span> <span class="k k-en" style="--i:4">Inggris.</span></span><span class="intro-l2"><span class="k" style="--i:5">Online.</span></span><span class="intro-l3"><span class="k k-merah" style="--i:6">Dengan</span> <span class="k k-merah" style="--i:7">beasiswa.</span></span></span>
       </h2>
-      <p class="intro-yayasan"><i class="orn-leaf" aria-hidden="true"></i><span>LCDU (<span lang="en" data-cfg-text="lcdu.namaLengkap">Language Course for Da'wah dan Ummah</span>), beasiswa bahasa dari <a class="tautan-yayasan" href="https://alfacentauri.sch.id/yayasan/" data-cfg-href="yayasan.url" target="_blank" rel="noopener">Yayasan Taqwa Cerdas Kreatif<span class="sr-only"> (buka di tab baru)</span></a>.</span><i class="orn-band" aria-hidden="true"></i></p>
+      <p class="intro-yayasan"><a class="intro-logo" href="https://alfacentauri.sch.id/yayasan/" data-cfg-href="yayasan.url" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/jaringan/yayasan.png" alt="" width="255" height="240" loading="lazy" decoding="async"></a><span>LCDU (<span lang="en" data-cfg-text="lcdu.namaLengkap">Language Course for Da'wah dan Ummah</span>), beasiswa bahasa dari <a class="tautan-yayasan" href="https://alfacentauri.sch.id/yayasan/" data-cfg-href="yayasan.url" target="_blank" rel="noopener">Yayasan Taqwa Cerdas Kreatif<span class="sr-only"> (buka di tab baru)</span></a>.</span><i class="orn-band" aria-hidden="true"></i></p>
     </div>
     <div class="intro-seni" aria-hidden="true">
       <figure class="frame-arch"><picture><source type="image/avif" srcset="assets/photos/aqsa-480.avif 480w, assets/photos/aqsa-960.avif 960w" sizes="(min-width:900px) 400px, 72vw"><img src="assets/photos/aqsa-960.webp" srcset="assets/photos/aqsa-480.webp 480w, assets/photos/aqsa-960.webp 960w" sizes="(min-width:900px) 400px, 72vw" alt="" loading="lazy" decoding="async" style="object-position:100% 50%"></picture></figure>
@@ -1660,12 +1654,6 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
        Pengantar — tepat setelah kalimat "beasiswa bahasa dari Yayasan …", jadi logo menjelaskan siapa Yayasan itu. Data =
        site-config.js jaringan[] (url + logo). Logo hanya dari berkas resmi (`logo`); tanpa logo = nama unit sebagai
        tulisan (bukan penampung kosong). HTML di bawah = cadangan tanpa JS, isinya sama dengan site-config.js. -->
-  <div class="wrap jaringan">
-    <p class="jaringan-label" id="jaringan-h">Di bawah naungan</p>
-    <ul class="jaringan-daftar" id="jaringan-daftar" aria-labelledby="jaringan-h" data-i18n-lewati>
-      <li><a href="https://alfacentauri.sch.id/yayasan/" target="_blank" rel="noopener"><img src="assets/jaringan/yayasan.png" alt="Yayasan Taqwa Cerdas Kreatif, Alfa Centauri" width="255" height="240" loading="lazy" decoding="async"><span class="sr-only"> (buka di tab baru)</span></a></li>
-    </ul>
-  </div>
 </section>
 
 <!-- ============ KENAPA LCDU: blok hijau, foto menempel di kiri (desktop) berganti mengikuti pernyataan ============
@@ -2494,21 +2482,6 @@ html[lang="ar"] h1[data-i18n],html[lang="ar"] h2[data-i18n],html[lang="ar"] h3[d
       ? '<li><a class="foot-alamat-tautan" href="' + esc(kantor.peta) + '" target="_blank" rel="noopener">' + IKON.alamat + '<span>' + esc(alamatKantor) + '<span class="sr-only"> ' + T('(Google Maps, buka di tab baru)') + '</span></span></a></li>'
       : '<li><address class="foot-alamat">' + IKON.alamat + '<span>' + esc(alamatKantor) + '</span></address></li>');
     var jar = cfg('jaringan'), uj = $('#foot-jaringan');
-    /* pita "Di bawah naungan" (akhir Pengantar): entri Yayasan dari jaringan[]; logo resmi bila `logo` diisi, selain itu nama sebagai tulisan */
-    var jd = $('#jaringan-daftar');
-    if (jd && jar && jar.length){
-      var tulisan = function(nama){
-        var m = /^(TK|SD|SMP|SMA)\s+(.+)$/.exec(nama), y = /^Yayasan\s+(.+)$/.exec(nama);
-        if (m) return '<b>' + esc(m[1]) + '</b> <small>' + esc(m[2]) + '</small>';
-        if (y) return '<small>Yayasan</small> <b>' + esc(y[1]) + '</b>';
-        return '<b>' + esc(T(nama)) + '</b>';
-      };
-      jd.innerHTML = jar.filter(function(j){ return j && j.url && /^Yayasan\b/.test(j.nama); }).map(function(j){   // pita = logo Yayasan SAJA (pemilik, 4 Des 2026; unit-unit dihapus dari pita, tetap di footer)
-        var isi = j.logo ? '<img src="' + esc(j.logo) + '" alt="' + esc(T(j.nama)) + ', Alfa Centauri" loading="lazy" decoding="async">'
-                         : '<span class="jw">' + tulisan(j.nama) + '</span>';
-        return '<li><a href="' + esc(j.url) + '" target="_blank" rel="noopener">' + isi + '<span class="sr-only"> ' + T('(buka di tab baru)') + '</span></a></li>';
-      }).join('');
-    }
     if (uj && jar && jar.length){
       var ada = jar.filter(function(j){ return j && j.url; });
       if (ada.length) uj.innerHTML = ada.map(function(j){

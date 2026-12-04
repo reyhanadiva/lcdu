@@ -216,7 +216,6 @@ window.LCDU_KAMUS.en = {
   "Pertanyaan yang sering diajukan": "Frequently asked questions",
   "<0/><1><2/><3><4>Unduh semua pertanyaan</4><5>PDF · 2 halaman</5></3></1><6/>": "<0/><1><2/><3><4>Download all questions</4><5>PDF · 2 pages, in Indonesian</5></3></1><6/>",
   "<0>Pertanyaan</0>": "<0>FAQ</0>",
-  "Pertanyaan": "FAQ",
-  "Di bawah naungan": "Under the auspices of"
+  "Pertanyaan": "FAQ"
  }
 };

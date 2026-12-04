@@ -650,9 +650,10 @@ Pemilik memilih per slide (slide 2 "gabung Pengantar + Kenapa" DITOLAK). Keputus
   "Pertanyaan" (EN tetap "FAQ"), tombol laci "Unduh semua pertanyaan", judul PDF sama.
 
 
-## Sesi 4 Des 2026: pita "Di bawah naungan"
-- Pita di akhir Pengantar (dulu "Jaringan pendidikan", 5 logo unit) kini **hanya logo Yayasan** (keputusan pemilik setelah
-  diskusi dengan tim): label "Di bawah naungan" + logo `assets/jaringan/yayasan.png` (resmi dari pemilik, biru, transparan,
-  tinggi 240 px; versi putih `yayasan-putih.png` disimpan) → tautan `jaringan[0].url` (https://alfacentauri.sch.id/yayasan/,
-  tab baru). Logo 64–88 px (memuat tulisan melingkar & slogan, jangan lebih kecil). JS: `jaringan[]` disaring `^Yayasan`.
-  Logo unit (tk/sd/smp/sma/englishnow.png) & entri config tetap disimpan; footer "Jaringan pendidikan" tidak berubah.
+## Sesi 4 Des 2026: logo Yayasan di baris Yayasan Pengantar
+- Pita terpisah di akhir Pengantar (dulu "Jaringan pendidikan" 5 logo unit, sempat "Di bawah naungan") **DIHAPUS** — pemilik:
+  "jangan redundant". Logo resmi Yayasan (`assets/jaringan/yayasan.png`, biru transparan, tinggi 240 px; versi putih
+  `yayasan-putih.png` disimpan) kini **menggantikan ikon daun** di baris `.intro-yayasan` ("LCDU (…), beasiswa bahasa dari
+  Yayasan Taqwa Cerdas Kreatif." — teks dipertahankan pemilik). `a.intro-logo` 56–72 px → `yayasan.url` (tab baru),
+  `tabindex=-1` + `aria-hidden` karena nama Yayasan di kalimat sudah tautan yang sama. Logo unit & `jaringan[]` tetap
+  (footer "Jaringan pendidikan" tidak berubah).

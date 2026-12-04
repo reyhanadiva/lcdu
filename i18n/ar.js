@@ -216,7 +216,6 @@ window.LCDU_KAMUS.ar = {
   "Pertanyaan yang sering diajukan": "الأسئلة الشائعة",
   "<0/><1><2/><3><4>Unduh semua pertanyaan</4><5>PDF · 2 halaman</5></3></1><6/>": "<0/><1><2/><3><4>حمّل جميع الأسئلة</4><5>PDF · صفحتان، بالإندونيسية</5></3></1><6/>",
   "<0>Pertanyaan</0>": "<0>الأسئلة الشائعة</0>",
-  "Pertanyaan": "الأسئلة الشائعة",
-  "Di bawah naungan": "تحت رعاية"
+  "Pertanyaan": "الأسئلة الشائعة"
  }
 };
