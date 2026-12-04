@@ -649,3 +649,10 @@ Pemilik memilih per slide (slide 2 "gabung Pengantar + Kenapa" DITOLAK). Keputus
 - **FAQ dalam bahasa Indonesia** (pemilik: "tanya jawab kurang oke"): judul "Pertanyaan yang sering diajukan", navbar & footer
   "Pertanyaan" (EN tetap "FAQ"), tombol laci "Unduh semua pertanyaan", judul PDF sama.
 
+
+## Sesi 4 Des 2026: pita "Di bawah naungan"
+- Pita di akhir Pengantar (dulu "Jaringan pendidikan", 5 logo unit) kini **hanya logo Yayasan** (keputusan pemilik setelah
+  diskusi dengan tim): label "Di bawah naungan" + logo `assets/jaringan/yayasan.png` (resmi dari pemilik, biru, transparan,
+  tinggi 240 px; versi putih `yayasan-putih.png` disimpan) → tautan `jaringan[0].url` (https://alfacentauri.sch.id/yayasan/,
+  tab baru). Logo 64–88 px (memuat tulisan melingkar & slogan, jangan lebih kecil). JS: `jaringan[]` disaring `^Yayasan`.
+  Logo unit (tk/sd/smp/sma/englishnow.png) & entri config tetap disimpan; footer "Jaringan pendidikan" tidak berubah.
